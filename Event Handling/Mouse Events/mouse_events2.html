@@ -1,0 +1,42 @@
+<html>
+<head>
+
+<script type="text/javascript">
+function coordinates(event)
+{
+//x=event.screenX;
+//y=event.screenY;
+x=event.screenX;
+y=event.screenY;
+alert("X=" + x + " Y=" + y)
+}
+function fun1()
+{
+ txt=document.getElementById('status')
+ txt.value="mouse over the link"
+}
+
+function fun2()
+{
+ txt=document.getElementById('status')
+ txt.value="mouse of the link"
+}
+
+
+</script>
+</head>
+<body onmousedown="coordinates(event)">
+
+
+
+
+<p>
+Click somewhere in the document. An alert box will alert the x and y coordinates of the cursor, relative to the screen.
+</p>
+<input type="text" id="status" value="Not over the link"/>
+
+<br>
+<a href="" onmouseover="fun1()" onmouseout="fun2()">Move Mouse Over ME</a>
+
+</body>
+</html>

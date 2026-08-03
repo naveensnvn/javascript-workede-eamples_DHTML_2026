@@ -1,0 +1,51 @@
+<html>
+<head>
+ <title>Background Highlighter</title>
+ <style type="text/css">
+  .wc_debug
+  {
+   background-color:#ffc;
+  }
+ </style>
+ <script type="text/javascript" src="../../Libraries/DebugHelp.js" ></script>
+ <script type="text/javascript">
+  //add the debud panel at the bottom of the page
+  observeEvent(window, 'load', function () {insertDebugPanel();} );
+ </script> 
+ 
+ <script type="text/javascript">
+  var BackgroundHighlighter = function (field, color) {
+   this.field = document.getElementById(field);
+   this.color = color;
+   
+   this.field['onfocus'] = this.onGotFocus;   
+   this.field['onblur'] = this.onLostFocus;    
+  };
+  BackgroundHighlighter.prototype = {
+   onLostFocus: function () {
+    this.field.style.backgroundColor = '';
+   },
+   onGotFocus: function () {
+    this.field.style.backgroundColor = this.color;
+   }
+  };
+  
+  function onPageLoad() {
+   //this function runs as soon as the page loads
+   new BackgroundHighlighter('userName', '#ff9');
+   new BackgroundHighlighter('company', '#ff9');   
+  }
+  
+  observeEvent(window, 'load', onPageLoad );
+  
+ </script>
+ 
+</head>
+
+<body>
+ <form action="#">
+  Name: <input type="text" name="userName" value="" id="userName"/> <br/>
+  Company: <input type="text" name="company" value="" id="company">
+ </form>
+</body>
+</html>

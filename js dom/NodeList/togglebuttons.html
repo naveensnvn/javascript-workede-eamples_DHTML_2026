@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+    <body> 
+    <button class="buttons">button1 </button>
+    <button  class="buttons">button2 </button>
+    <button  class="buttons" >button3 </button>
+    <button  class="buttons" >button4</button>
+
+    <br>
+    <br/>
+
+    <p id="result">result</p>
+</body>
+<script>
+buttons=document.querySelectorAll(".buttons")
+buttons.forEach(button=>
+{
+    button.classList.add("enabled")
+})
+buttons.forEach(button=>
+{
+    button.addEventListener("mouseover",event=>
+    {
+        event.target.classList.toggle("hover")
+    })
+ } )
+ buttons.forEach(button=>
+{
+    button.addEventListener("mouseout",event=>
+    {
+        event.target.classList.toggle("out")
+    })
+ } )
+
+
+</script>
+</html>

@@ -1,0 +1,34 @@
+
+<html>
+<body>
+
+<script type="text/javascript">
+image0="click here2.gif";
+href0="changeimage.html";
+alt0="W3Schools.com";
+
+image1="click here.gif";
+href1="changeinnerHTML.html";
+alt1="HTML Reference";
+
+image2="back.gif";
+href2="document.body.style.background.html";
+alt2="ASP Free";
+
+len=3;
+
+now=new Date();
+now=now.getSeconds();
+rnd=now%len;
+
+image=eval("image"+rnd);
+href=eval("href"+rnd);
+alt=eval("alt"+rnd);
+
+document.write("<a href='" + href + "'>");
+document.write("<img src='" + image + "' alt='" + alt + "'></a>");
+</script>
+
+<h3>Refresh this page to see the banner change</h3>
+</body>
+</html>

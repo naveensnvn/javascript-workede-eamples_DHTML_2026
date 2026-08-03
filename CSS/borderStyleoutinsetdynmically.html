@@ -1,0 +1,37 @@
+<html>
+<head>
+
+<script type="text/javascript">
+function inset(elmnt)
+{
+elmnt.style.borderStyle="inset";
+} 
+
+
+function outset(elmnt)
+{
+elmnt.style.borderStyle="outset";
+}  
+
+
+</script>
+
+<style>
+td
+{
+background:C0C0C0;
+border:2px outset;
+}
+
+</style>
+</head>
+<body>
+
+
+<table width="40%">
+<tr><td onmouseover="inset(this)" onmouseout="outset(this)">this is text 1 </td></tr>
+<tr><td onmouseover="inset(this)" onmouseout="outset(this)">this is text 2 </td></tr>
+<tr><td onmouseover="inset(this)" onmouseout="outset(this)">this is text 3</td></tr>
+</table>
+</body>
+</html>

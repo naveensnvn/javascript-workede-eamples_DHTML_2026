@@ -1,0 +1,51 @@
+<html>
+<head>
+<script language="JavaScript">
+/*function ValidateForm(form)
+{ 
+ErrorText= ""; 
+//if ( ( form.gender[0].checked == false ) && ( form.gender[1].checked == false ) ) 
+if(( form.gender[0].checked==false) && (form.gender[1].checked==false))
+{
+alert ( "Please choose your Gender: Male or Female" ); 
+return false; 
+}
+return true; 
+}  */
+// botnh function works
+function ValidateForm(form)
+{ 
+ErrorText= ""; 
+//var  chks document.feedback.gender.lenght;
+var chks = document.getElementsByName('gender');
+var ischecked=true;
+for(i=0;i<chks.length;i++)
+{
+if(chks[i].checked==true)
+{
+ischecked=false;
+break;
+}
+}
+if(ischecked==false)
+{
+alert ( "Please choose your Gender: Male or Female" ); 
+return false; 
+}
+return true; 
+} 
+ 
+
+
+</script>
+</head><body>
+<br>
+<form name="feedback"  method="post">
+Your Gender: <input type="radio" name="gender" value="Male"> Male
+<input type="radio" name="gender" value="Female"> Female 
+<input type="button" name="SubmitButton" value="Submit" onClick="ValidateForm(this.form)"> 
+<input type="reset" value="Reset"> 
+</form>
+
+</body>
+</html>

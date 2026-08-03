@@ -1,0 +1,57 @@
+<html>
+<head>
+<title>Slider</title>
+<style type="text/css">
+#divSlider {
+ height:10px;
+ width:2px;
+ background-color:red;
+ position:relative;
+ top:-11px;
+ left:1px;
+}
+
+#divSliderBG {
+ height:12px;
+ width:102px;
+ background-color:blue;
+}
+</style>
+<script type="text/javascript">
+
+var TIMER, TIMES_UP, Slider;
+function resetTimer(){
+ TIMES_UP = true;
+ var slider = document.getElementById("divSlider");
+ slider.style.left = "1px";
+ clearTimeout(TIMER);
+}
+
+function decrementTimer(){
+ TIMES_UP = false;
+ var slider = document.getElementById("divSlider");
+ var curLeft = parseInt(slider.style.left);
+ if (curLeft < 100) {
+  slider.style.left = curLeft + 1 + "px";
+  TIMER = setTimeout(decrementTimer, 100);
+ } else {
+  alert("Time's up!");
+  resetTimer();
+ }
+}
+</script>
+</head>
+
+<body onload="resetTimer();">
+
+<div id="divSliderBG"><img src="Images/Transparent.gif" 
+  height="1" width="1"></div>
+<div id="divSlider"><img src="Images/Transparent.gif" 
+  height="1" width="1"></div>
+
+<form>
+ <input type="button" value="Start Timer" onclick="decrementTimer();">
+</form>
+
+</body>
+</html>

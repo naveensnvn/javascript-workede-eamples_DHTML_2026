@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<button id="myButton">Insert element</button>
+
+<div style="width:300px; height:200px; border:1px solid black;">college</div>
+<div style="width:300px; height:200px; border:1px solid black;">college</div>
+<div style="width:300px; height:200px; border:1px solid black;"college</div>
+<div style="width:300px; height:200px; border:1px solid black;">college</div>
+
+<script>
+document.getElementById("myButton").addEventListener("click", function () 
+{
+    const myElement = document.createElement("div");
+
+    myElement.style.width = "300px";
+    myElement.style.height = "200px";
+    myElement.style.border = "1px solid black";
+
+    this.insertAdjacentElement("afterend", myElement);
+});
+</script>
+
+</body>
+</html>

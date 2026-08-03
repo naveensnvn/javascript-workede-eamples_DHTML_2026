@@ -1,0 +1,20 @@
+<html>
+<head>
+<script language="JavaScript">
+function loadurl() 
+{ 
+alert("hello");
+window.open(document.form2.s1.options[document.form2.s1.selectedIndex].value);
+} 
+</script>
+</head>
+<body>
+<form name="form2"> 
+<select name="s1" size="1" onChange="loadurl()"> 
+<option selected value="simple.html">openwindowandcenterit.html</option> 
+<option value="winclose.html">onclicknewdocument.html</option> 
+<option value="windowopen3.html">dialogwindow.html</option> 
+</select> 
+</form>
+</body>
+</html>

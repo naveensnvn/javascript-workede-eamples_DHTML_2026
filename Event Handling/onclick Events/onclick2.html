@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h1>JavaScript HTML Events</h1>
+<h2>The onclick Attribute</h2>
+<p id="demo"></p>
+
+<button onclick="this.innerHTML=Date()">Time IS?</button>
+<button onclick="displaydate()"> time is </button>"
+<button id="mybutton1">  Click Me</button>
+<button id="mybutton2">Click Me</button>
+<button id="btn">Click Me!</button>
+<button id="myButton">Click me</button>
+<script>
+
+
+
+
+
+myButton=document.getElementById("myButton")
+myButton.addEventListener("click", function(event) 
+{
+event.target.style.backgroundColor = "red";
+});
+
+
+
+let btn=document.querySelector('#btn')
+btn.addEventListener('click',handleClick)
+
+function handleClick() 
+{
+    alert('It was clicked!');
+}
+let btn1=document.getElementById('mybutton1');
+btn1.onclick=()=>
+{
+    alert("clicked button")
+}
+
+function displaydate()
+{
+    document.getElementById('demo').innerHTML=Date()
+}
+
+let btn2=document.getElementById('mybutton2');
+btn2.addEventListener("click", () => 
+{
+    alert("Button clicked using addEventListener!");
+});
+
+</script>
+</body>
+</html>

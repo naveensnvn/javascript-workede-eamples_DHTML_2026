@@ -1,0 +1,26 @@
+<HTML>
+<HEAD>
+<SCRIPT language="JavaScript">
+function check_it()
+{
+ var theurl=document.f1.t1.value;
+ var tomatch= /http:\/\/[A-Za-z0-9\.-]{3,}\.[A-Za-z]{3}/
+ if (tomatch.test(theurl))
+ {
+     alert("valid URL");
+     return true;
+ }
+ else
+ {
+ alert("invalid URL");
+     return false; 
+ }
+}
+</SCRIPT>
+</HEAD>
+<BODY>
+<FORM name="f1"  onSubmit="return check_it()">
+URL:<INPUT type="text" name="t1">
+    <INPUT type="submit" value="Submit">
+</BODY>
+</HTML>

@@ -1,0 +1,22 @@
+<script Language="JavaScript">
+
+// allow only 150 characters maximum in the comment field
+if (theForm.comment.value.length > 150)
+{
+alert("Please enter at most 150 characters in the comment field.");
+theForm.comment.focus();
+return (false);
+}
+alert("ok");
+}
+</script>
+
+<form  method="POST" onsubmit="return Form1_Validator(this)" name="Form1">
+<input type="submit" name="Submit" value="Submit"><p>
+Comment: (Please enter 150 characters maximum.)<br>
+<textarea name="comment" rows="4" cols="50" wrap="virtual">
+</textarea><br>
+
+
+
+<input type="submit" name="Submit" value="Submit"> <p>

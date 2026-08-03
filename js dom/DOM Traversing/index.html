@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <ul id="fruits">
+        <li id="apple">apple</li>
+        <li id="oranges">oranges</li>
+         <li id="papppaya">papppaya</li>
+        <li id="guava">guava</li>
+       
+    </ul>
+   <ul id="vegatables">
+        <li id="carrots">carrots</li>
+        <li id="cauliflower">cauliflower</li>
+         <li id="brinjal">brinjal</li>
+        <li id="tomato">tomato</li>
+       
+    </ul>
+     <ul id="desserts">
+        <li id="cake">cake</li>
+        <li id="pie" >pie</li>
+         <li id="icecream">ice cream</li>
+       
+    </ul>
+
+<button onclick="fun()" id="btnsubmit">Click Here</button>
+<button onclick="fun1()" id="btnsubmit">Click Here</button>
+<button onclick="fun2()" id="btnsubmit">Click Here</button>
+<button onclick="fun3()" id="btnsubmit">Access Next siblings</button>
+<button onclick="fun4()" id="btnsubmit">Access previous siblings</button>
+<button onclick="fun5()" id="btnsubmit">parent element property siblings</button>
+<button onclick="fun6()" id="btnsubmit">children property siblings</button>
+<p id="result">results</p>
+</body>
+<script>
+function fun()
+{
+    alert("hello")
+    const element=document.getElementById("fruits");
+    const firstChild=element.firstElementChild;
+    firstChild.style.color="orange";
+    firstChild.style.backgroundColor="yellow"
+
+    const element1=document.getElementById("vegatables");
+    const firstChild1=element1.firstElementChild;
+    firstChild1.style.color="blue";
+    firstChild1.style.backgroundColor="red";
+
+    const lastelement=document.getElementById("fruits")
+    const lastchild=lastelement.lastElementChild;
+    lastchild.style.color="yellow";
+    lastchild.style.backgroundColor="purple"
+
+    const lastelement1=document.getElementById("desserts")
+    const lastchild1=lastelement1.lastElementChild;
+    lastchild1.style.color="red";
+    lastchild1.style.backgroundColor="blue"
+
+
+}
+
+function fun1()
+{
+       const ulelements=document.querySelectorAll("ul")
+    ulelements.forEach(ulelements=>
+    {
+        const firstChild=ulelements.firstElementChild;
+        firstChild.style.backgroundColor="green";
+        firstChild.style.color="yellow"
+    })
+}
+
+function fun2()
+{
+       const ulelements=document.querySelectorAll("ul")
+    ulelements.forEach(ulelements=>
+    {
+        const lastChild=ulelements.lastElementChild
+        lastChild.style.backgroundColor="violet";
+        lastChild.style.color="black"
+    })
+}
+function fun3()
+{
+    //nextElementSibling
+const element=document.getElementById("oranges");
+const nextSibling=element.nextElementSibling;
+nextSibling.style.backgroundColor="violet";
+nextSibling.style.color="black"
+
+const element1=document.getElementById("oranges");
+const nextSibling1=element1.nextElementSibling;
+nextSibling1.style.backgroundColor="blue";
+nextSibling1.style.color="red"
+
+const element2=document.getElementById("pie");
+const nextSibling2=element2.nextElementSibling;
+nextSibling2.style.backgroundColor="blue";
+nextSibling2.style.color="red"
+
+
+const element3=document.getElementById("fruits");
+const nextSibling3=element3.nextElementSibling;
+nextSibling3.style.backgroundColor="red";
+nextSibling3.style.color="blue"
+
+const element4=document.getElementById("vegatables");
+const nextSibling4=element4.nextElementSibling;
+nextSibling4.style.backgroundColor="yellow";
+nextSibling4.style.color="green"
+
+}
+function fun4()
+{
+    //previousSibling
+const element=document.getElementById("oranges");
+const previousSibling=element.previousElementSibling
+previousSibling.style.backgroundColor="violet";
+previousSibling.style.color="black"
+
+const element1=document.getElementById("cauliflower");
+const previousSibling1=element1.previousElementSibling;
+previousSibling1.style.backgroundColor="pink";
+previousSibling1.style.color="gray"
+
+const element2=document.getElementById("icecream");
+const previousSibling2=element2.previousElementSibling;
+previousSibling2.style.backgroundColor="blue";
+previousSibling2.style.color="red"
+
+
+const element3=document.getElementById("desserts");
+const previousSibling3=element3.previousElementSibling;
+previousSibling3.style.backgroundColor="red";
+previousSibling3.style.color="blue"
+
+const element4=document.getElementById("vegatables");
+const previousSibling4=element4.previousElementSibling;
+previousSibling4.style.backgroundColor="yellow";
+previousSibling4.style.color="green"
+
+}
+
+function fun5()
+{
+    //parent
+const element=document.getElementById("apple");
+const parent=element.parentElement;
+parent.style.backgroundColor="violet";
+parent.style.color="black"
+
+const element1=document.getElementById("cauliflower");
+const parent1=element1.parentElement;
+parent1.style.backgroundColor="pink";
+parent1.style.color="gray"
+
+const element2=document.getElementById("icecream");
+const parent2=element2.parentElement;
+parent2.style.backgroundColor="blue";
+parent2.style.color="red"
+
+
+/* const element3=document.getElementById("desserts");
+const parent3=element3.parentElement;
+parent3.style.backgroundColor="red";
+parent3.style.color="blue"
+
+const element4=document.getElementById("vegatables");
+const parent4=element4.parentElement;
+parent4.style.backgroundColor="yellow";
+parent4.style.color="green"  */
+
+}
+
+function fun6()
+{
+    
+    const element=document.getElementById("fruits");
+    const children=element.children;
+    Array.from(children).forEach(child=>
+    {
+        child.style.backgroundColor="yellow";
+        child.style.color="green"
+    })
+
+
+    const element1=document.getElementById("vegatables");
+    const children1=element1.children;
+    Array.from(children1).forEach(child=>
+    {
+        child.style.backgroundColor="red";
+        child.style.color="blue"
+    })
+
+    const element3=document.getElementById("desserts");
+    const children3=element3.children;
+    Array.from(children3).forEach(child=>
+    {
+        child.style.backgroundColor="orange";
+        child.style.color="yellow"
+    })
+    //acessing  by array index
+    const element4=document.getElementById("fruits");
+    const children4=element.children;
+    children4[1].style.backgroundColor="green"
+     children4[1].style.color="red"
+
+    const element5=document.getElementById("vegatables");
+    const children5=element5.children;
+    children5[2].style.backgroundColor="violet"
+        children4[1].style.color="yellow"
+}
+
+
+</script>
+</html>

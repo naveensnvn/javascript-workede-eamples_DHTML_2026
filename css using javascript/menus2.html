@@ -1,0 +1,51 @@
+<html>
+<head>
+<title>Interdependent Select Menus</title>
+<script type="text/javascript">
+var MENU = [];
+MENU[0] = [];
+MENU[1] = [];
+
+MENU[0][0] = new Option("New York", "NY");
+MENU[0][1] = new Option("New York City", "NYC");
+MENU[0][2] = new Option("Syracuse", "SYR");
+MENU[0][3] = new Option("Albany", "ALB");
+MENU[0][4] = new Option("Rochester", "ROC");
+
+MENU[1][0] = new Option("California", "CA");
+MENU[1][1] = new Option("Los Angeles", "LAN");
+MENU[1][2] = new Option("San Diego", "SDI");
+MENU[1][3] = new Option("San Francisco", "SFR");
+MENU[1][4] = new Option("Oakland", "OAK");
+ 
+function populateMain(mainSel, subSel){
+ var mainMenu = mainSel;
+ var subMenu = subSel;
+ mainMenu.options.length = 0;
+ for (var i = 0; i < MENU.length; i++) {
+  mainMenu.options[i] = MENU[i][0];
+ }
+ populateSub(mainMenu, subMenu);
+}
+
+function populateSub(mainSel, subSel){
+ var mainMenu = mainSel;
+ var subMenu = subSel;
+ var optMainMenu;
+ subMenu.options.length = 1;
+ optMainMenu = mainMenu.selectedIndex;
+ for (var i = 1; i < MENU[optMainMenu].length; i++) {
+  subMenu.options[i] = MENU[optMainMenu][i];
+ }
+}
+</script>
+</head>
+<body onload="populateMain(document.Menus.State, document.Menus.City);">
+<form name="Menus">
+ <select name="State" onchange="populateSub(this, this.form.City);"></select>
+ <select name="City">
+  <option value="0">--Please Choose--</option>
+ </select>
+</form>
+</body>
+</html>

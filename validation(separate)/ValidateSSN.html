@@ -1,0 +1,25 @@
+<html>
+<head>
+<title>ssn Checker</title>
+<script type="text/javascript">
+var RE_SSN = /^[0-9]{3}[\- ]?[0-9]{2}[\- ]?[0-9]{4}$/;
+
+// EX 435-12-1234,123-23-7645
+function checkSsn(ssn)
+{
+ if (RE_SSN.test(ssn)) 
+ {
+  alert("VALID SSN");
+ } else {
+  alert("INVALID SSN");
+ }
+}
+</script>
+</head>
+<body>
+ <form onsubmit="return false;">
+  <input type="text" name="ssn" size="20">
+  <input type="button" value="Check"  onclick="checkSsn(this.form.ssn.value);">
+ </form>
+</body>
+</html>

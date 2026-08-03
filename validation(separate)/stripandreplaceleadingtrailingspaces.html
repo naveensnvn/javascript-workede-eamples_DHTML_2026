@@ -1,0 +1,22 @@
+	<html>
+    <head>
+    <script type="text/javascript">
+function validateForm() 
+{
+var x = document.forms["myForm"]["Alphabet"].value;
+x = x.replace(/^\s+|\s+$/g,""); // strip all leading and trailing spaces
+alert(x);
+y = x.replace(/\s{2,}/g," "); // replace multiple spaces with one space
+alert(y);
+}
+
+</script>
+</head>
+<body>
+<form id="myForm">
+Only alpha characters, spaces, apostrophe, hyphen, full stop and & are valid in this field
+ <input type='text' id='Alphabet'/>
+<INPUT value="Submit" type="submit" onClick="return validateForm()" > 
+</form>
+</body>
+	</html>

@@ -1,0 +1,23 @@
+<html>
+<head>
+  <title>JavaScript Unleashed</title>
+</head>
+<body>
+  <h2>
+    Embedded Sounds in JavaScript
+
+  </h1>
+  <embed mastersound name="sound1" src="test.wav" volume="100" hidden="true"
+    autostart="false">
+  <hr>
+  This document includes a hidden embedded sound, which is loaded after
+  the page is loaded. You can use the JavaScript buttons below to control
+  the sound.
+  <hr>
+  <form name="form1">
+    <input type="button" value="Play" onclick="document.sound1.play(true)">
+    <input type="button" value="Pause" onclick="document.sound1.pause()">
+    <input type="button" value="Stop" onclick="document.sound1.stop()">
+  </form>
+</body>
+</html>

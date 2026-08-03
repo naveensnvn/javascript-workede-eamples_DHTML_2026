@@ -1,0 +1,27 @@
+<html>
+<head>
+<script type="text/javascript">
+function validate()
+{
+txt=document.form.email.value;
+var r1=new RegExp("@");
+var pos1=r1.test(txt);
+pos2=txt.search(\.\);
+if(pos1==false && pos2>0)
+{
+alert("invalid email");
+}
+}
+
+
+</script>
+</head>
+<body>
+<form onSubmit="validate()">
+
+Email: <input type="text" name="email" size="30">
+<input type="submit" value="Submit"> 
+</form>
+</body>
+</html>
+

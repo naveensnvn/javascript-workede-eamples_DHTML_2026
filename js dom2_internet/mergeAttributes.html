@@ -1,0 +1,27 @@
+<html>
+<body>
+
+
+<div id="myDiv1" style="border:solid blue 2px; width:600px; height:200px;">
+    college
+</div>
+
+<div id="myDiv2">mysuru</div>
+
+<button onclick="function1();">Merge attributes</button>
+
+
+</body>
+<script>
+function function1() {
+    var myDiv1 = document.getElementById("myDiv1");
+    var myDiv2 = document.getElementById("myDiv2");
+
+    for (var i = 0; i < myDiv1.attributes.length; i++)
+     {
+        var attr = myDiv1.attributes[i];
+        myDiv2.setAttribute(attr.name, attr.value);
+    }
+}
+</script>
+</html>

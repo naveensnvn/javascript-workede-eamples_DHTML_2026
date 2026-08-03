@@ -1,0 +1,36 @@
+<html>
+<body>
+<script type="text/javascript">
+if (window.XMLHttpRequest)
+  {// code for IE7+, Firefox, Chrome, Opera, Safari
+  xmlhttp=new XMLHttpRequest();
+  }
+else
+  {// code for IE6, IE5
+  xmlhttp=new ActiveXObject("Microsoft.XMLHTTP");
+  }
+xmlhttp.open("GET","books.xml",false);
+xmlhttp.send();
+xmlDoc=xmlhttp.responseXML; 
+
+//book category
+txt=xmlDoc.getElementsByTagName("book")[0].getAttribute("category");
+document.write(txt);
+document.write("<br/>");
+txt2=xmlDoc.getElementsByTagName("title")[0].getAttribute("lang");
+document.write(txt2);
+document.write("<br/>");
+txt3=xmlDoc.getElementsByTagName("book")[1].getAttribute("category");
+document.write(txt3);
+document.write("<br/>");
+txt4=xmlDoc.getElementsByTagName("title")[1].getAttribute("lang");;
+document.write(txt4);
+document.write("<br/>");
+txt5=xmlDoc.getElementsByTagName("book")[2].getAttribute("category");
+document.write(txt5);
+
+
+</script>
+</body>
+</html>
+

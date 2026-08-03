@@ -1,0 +1,54 @@
+<?xml version = "1.0"?> 	
+<html>
+<head>
+<script type='text/javascript'>
+function formValidator()
+{ var usn = document.getElementById('req1');
+  var sem = document.getElementById('req2');
+  if(isCorrect(usn))
+    { if(isPerfect(sem))
+          return true;
+    }
+    return false;
+} 
+function isPerfect(elem2)
+{  var alphaExp2 = /[1-8]$/
+  if(elem2.value.length == 0)
+   { alert("Semester Number is empty");
+	elem2.focus();
+	return false;
+   }
+  else if(!elem2.value.match(alphaExp2))
+   { alert("Invalid Semester Number");
+	elem2.focus();
+	return false;
+   } 
+ alert("Semester Number IS CORRECT");
+ return true;
+}
+function isCorrect(elem1)
+{var alphaExp1 = /[1-4][A-Z][A-Z][0-9][0-9][A-Z][A-Z][0-9][0-9][0-9]$/
+  if(elem1.value.length == 0)
+   {	alert("US Number is empty");
+	elem1.focus();
+	return false;
+   }
+   else if(!elem1.value.match(alphaExp1))
+        { alert("US Number should be in DAADDAADDD format");
+	  	elem1.focus();
+	  	return false; }	           
+ alert("US Number IS CORRECT");
+ return true;
+}
+</script>
+</head>	
+<body>
+<form onsubmit='return formValidator()'>
+Enter your USN. in DUUDDUUDDD format : 
+ 		<input type='text' id='req1'/> <BR/>
+Enter your Sem. in D[1-8] format : 
+ 	<input type='text' name='req2'/> <BR/>
+<input type='submit' value='Check Field' />
+</form>
+</body>
+</html>

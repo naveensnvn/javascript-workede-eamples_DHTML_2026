@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>DOM Manipulation in Javascript</title>
+<script src="script.js" defer></script>
+</head>
+<body>
+<div id="root">
+    <p id="title">Hello javascript!</p>
+    <p id="test">This is a simple paragraph for you.</p>
+</div>
+<button onclick="remove()">Remove</button>
+<!-- We can remove an element by using removeChild() method. The script code is as follows -->
+     <script>
+        function remove()
+        {
+           var parentElem = document.getElementById("root");
+           var childElem = document.getElementById("test");
+           parentElem.removeChild(childElem);
+        }
+     </script>
+</body>
+</html>

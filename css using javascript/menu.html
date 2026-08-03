@@ -1,0 +1,36 @@
+<html>
+<head>
+<title>Jump Menus</title>
+<script type="text/javascript">
+function jumpMenu(select){
+ var i = select.selectedIndex;
+ var selection = select.options[i].value;
+ var url = "http://www.50states.com/" + selection + ".htm";
+ location.href = url;
+}
+
+function toggleButton(form){
+ if (form.State.selectedIndex === 0) {
+  form.btnJump.disabled = true;
+ } else {
+  form.btnJump.disabled = false;
+ }
+}
+</script>
+</head>
+<body onload="toggleButton(document.forms[0]);">
+<form>
+ <select name="State" onChange="toggleButton(this.form);">
+  <option value="0">--SELECT A STATE--</option>
+  <option value="alabama">Alabama</option>
+  <option value="illinois">Illinois</option>
+  <option value="massachu">Massachusetts</option>
+  <option value="montana">Montana</option>
+  <option value="ncarolin">North Carolina</option>
+  <option value="wvirgini">West Virginia</option>
+ </select>
+ <input type="button" name="btnJump" value="GO"
+   onclick="jumpMenu(this.form.State);">
+</form>
+</body>
+</html>

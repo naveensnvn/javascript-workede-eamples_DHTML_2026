@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<button id="button1">ADD EVENT</button><br />
+<button id="button-cancel">REMOVE EVENT</button><br />
+<div id="#div1">
+     </div>
+     
+<!-- ADD EVENT -->
+<script type="text/javascript">
+    document.getElementById("button1").addEventListener("click", onloadHandler, false);
+    function onloadHandler() 
+    {
+        document.getElementById("#div1").innerText = "Hello Event 3";
+    }
+</script>
+<!-- REMOVE EVENT -->
+<script type="text/javascript">
+    document.getElementById("button-cancel").removeEventListener("click", remove, false);
+    function remove() 
+    {
+        alert("REMOVED EVENT");
+    }
+</script>
+</body>
+</html>

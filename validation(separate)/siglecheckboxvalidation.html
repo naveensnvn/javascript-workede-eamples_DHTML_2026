@@ -1,0 +1,25 @@
+ 
+<html>
+<head>
+<script language="javascript">
+function validate(chk)
+{
+
+	
+	if(chk.checked==1)
+	alert("Thank You")
+	else
+	alert("You didn't check it! Let me check it for you.");
+	   chk.checked = 1; 
+}
+</script>
+</head>
+<body>
+<form>
+<input type="checkbox" name="chk1">Please Check Me
+<p>
+<input type="button" value="check" onclick="return validate(chk1);">
+</form>
+</body>
+</html>
+

@@ -1,0 +1,38 @@
+<html>
+<head>
+<script language="JavaScript">
+function doNew() 
+{
+var myWind
+// Contents of a Main Window Document That Generates a Second Window
+ /*( if(!myWind || myWind.closed)
+  {
+  myWind=window.open(" ","SubWindow",Height=400,Width=350,resizable");
+  
+  }
+  
+  else
+  {
+  // bring existing subwindow to the front
+  
+  myWind.focus();
+  } */
+  
+  
+   if (!myWind || myWind.closed) {
+  
+        myWind = window.open("DisplayWindowInfo.html","subWindow",
+           "HEIGHT=200,WIDTH=350,resizable")
+    } else {
+        // bring existing subwindow to the front
+        myWind.focus()
+    } 
+}
+
+</script>
+</head>
+<body>
+<INPUT TYPE="button" NAME="storage" VALUE="Make a Window" onClick="doNew()">
+
+</body>
+</html>

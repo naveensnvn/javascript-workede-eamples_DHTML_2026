@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h1>JavaScript Events</h1>
+<button id="elem">Click me</button>
+<h2>The mouseover and mousout Events</h2>
+
+<div id="box"
+style="width:200px;height:100px;padding:16px;border:1px solid #000;">
+Move mouse over this box!
+</div>
+<p id="demo">Move the mouse in this window!</p>
+
+   <input type="button"id="btn1" value="Click here" onmousedown="fun()">
+         
+   click the mouse button to triger the onmousedown event
+
+<script>
+
+class Menu 
+{
+    elem=document.getElementById('elem')
+
+    handleEvent(event) 
+    {
+      switch(event.type)
+       {
+        case 'mousedown':
+          elem.innerHTML = "Mouse button pressed";
+          break;
+        case 'mouseup':
+          elem.innerHTML += "...and released.";
+          break;
+      }
+    }
+  }
+
+  let menu = new Menu();
+
+  elem.addEventListener('mousedown', menu);
+  elem.addEventListener('mouseup', menu);
+
+
+
+    const btn1 = document.getElementById("btn1");
+    btn1.addEventListener("mousedown",function()
+    {
+        alert("mouse down event")
+
+    })
+
+document.addEventListener("mousemove", function (event)
+ {
+  document.getElementById("demo").innerHTML = "X: " + event.clientX + " Y: " + event.clientY;
+});
+
+const box = document.getElementById("box");
+// Let box listen for mouseover
+box.addEventListener("mouseover",function()
+{
+  box.innerHTML="Mouse Over me"
+});
+// Let box listen for mouseout
+box.addEventListener("mouseout",function()
+{
+    box.innerHTML="mouse is out of box"
+})
+
+
+
+</script>
+</body>
+</html>

@@ -1,0 +1,112 @@
+<script Language="JavaScript">
+<!--
+function Form1_Validator(theForm)
+{
+
+// check if no drop down or first drop down is selected, if so, invalid selection
+if (theForm.date_month.selectedIndex <= 0)
+{
+alert("Please select a month.");
+theForm.date_month.focus();
+return (false);
+}
+
+// check if no drop down or first drop down is selected, if so, invalid selection
+if (theForm.date_day.selectedIndex <= 0)
+{
+alert("Please select a day.");
+theForm.date_day.focus();
+return (false);
+}
+
+// check if no drop down or first drop down is selected, if so, invalid selection
+if (theForm.date_year.selectedIndex <= 0)
+{
+alert("Please select a year.");
+theForm.date_year.focus();
+return (false);
+}
+
+}
+</script>
+
+<form  method="POST" onsubmit="return Form1_Validator(this)" name="Form1">
+<input type="submit" name="Submit" value="Submit"><p>
+
+2 checks: Check that at least one drop down has been selected.
+The first drop down is an invalid selection.<p>
+
+Date Month:
+	<select NAME="date_month">
+		<option VALUE="0">
+		<option VALUE="1">1
+		<option VALUE="2">2
+		<option VALUE="3">3
+		<option VALUE="4">4
+		<option VALUE="5">5
+		<option VALUE="6">6
+		<option VALUE="7">7
+		<option VALUE="8">8
+		<option VALUE="9">9
+		<option VALUE="10">10
+		<option VALUE="11">11
+		<option VALUE="12">12		
+	</select>
+	 
+	Day:
+	<select NAME="date_day">
+		<option VALUE="0">
+		<option VALUE="1">1
+		<option VALUE="2">2
+		<option VALUE="3">3
+		<option VALUE="4">4
+		<option VALUE="5">5
+		<option VALUE="6">6
+		<option VALUE="7">7
+		<option VALUE="8">8
+		<option VALUE="9">9
+		<option VALUE="10">10
+		<option VALUE="11">11
+		<option VALUE="12">12
+		<option VALUE="13">13
+		<option VALUE="14">14
+		<option VALUE="15">15
+		<option VALUE="16">16
+		<option VALUE="17">17
+		<option VALUE="18">18
+		<option VALUE="19">19
+		<option VALUE="20">20
+		<option VALUE="21">21
+		<option VALUE="22">22
+		<option VALUE="23">23
+		<option VALUE="24">24
+		<option VALUE="25">25
+		<option VALUE="26">26
+		<option VALUE="27">27
+		<option VALUE="28">28
+		<option VALUE="29">29
+		<option VALUE="30">30
+		<option VALUE="31">31		
+	</select>
+	 
+	Year:
+	<select NAME="date_year">
+		<option VALUE="0">
+		<option VALUE="2000">2000
+		<option VALUE="1999">1999
+		<option VALUE="1998">1998
+		<option VALUE="1997">1997
+		<option VALUE="1996">1996
+		<option VALUE="1995">1995
+		<option VALUE="1994">1994
+		<option VALUE="1993">1993
+		<option VALUE="1992">1992
+		<option VALUE="1991">1991
+		<option VALUE="1990">1990
+	</select>
+<br>
+
+
+<input type="submit" name="Submit" value="Submit">
+<input type="reset" name="Reset" value="Reset"><p>
+</form>

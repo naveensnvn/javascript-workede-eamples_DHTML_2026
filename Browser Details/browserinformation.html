@@ -1,0 +1,54 @@
+<html>
+<HEAD>
+
+<title>Browser infomation</title>
+
+<script language="javascript">
+
+document.write('Browser'+navigator.appName);
+document.write('<br>Version:'+navigator.appVersion);
+document.write('<br>Codename:'+navigator.appCodeName);
+document.write('<br>Language: ' + navigator.language);
+document.write('<br>Platform: ' + navigator.platform);
+document.write('<br>User Agent:' + navigator.userAgent);
+document.write('<br>cookie Enabled  :' +navigator.cookieEnabled)
+document.write('<br>Java Enabled: ' + navigator.javaEnabled());
+document.write("<br>navigator.mimeTypes: ".bold() + navigator.mimeTypes);
+document.write("<br>navigator.plugins: ".bold() + navigator.plugins);
+document.write("<br/>document.title"+document.title);
+
+document.write("<br/>The background color is "+document.bgColor);
+document.write("<br/>The text color is "+document.fgColor);
+document.write("<br/>The link color is "+document.linkColor);
+document.write("<br/>The visited link color is "+document.vlinkColor); 
+document.write("<br/>The active link color is "+document.alinkColor);
+
+document.write("<br/>Last Modified: "+document.lastModified+"<BR>");
+document.write("<br/>URL: "+document.URL);
+
+/*document.write('<br> navigator.plugins: '+navigator.plugins);
+document.write(' <br> navigator.mimeTypes:'+navigator.mimeTypes); */
+document.write('<br>URL:  ' +document.location.href);
+document.write('<br>Title:'+document.title);
+document.write('<br>Referrer:'+document.refferrer);
+document.write('<br>Host: '+location.host);
+document.write('<br>Host Name: '+location.hostname);
+document.write('<br>Path Name:'+location.pathname);
+document.write('<br>Port: '+location.port); 
+
+document.write('<br>Plugins:');
+
+for (var i=0; i<navigator.plugins.length;i++)
+{
+    document.write('<br> ' +navigator.plugins[i].name);
+}
+
+
+
+</SCRIPT>
+
+
+</HEAD>
+
+<BODY>
+</body></HTML>

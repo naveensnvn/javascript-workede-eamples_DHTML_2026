@@ -1,0 +1,32 @@
+	<html>
+    <head>
+    <script type="text/javascript">
+// If the element's string matches the regular expression it is all letters
+function isAlphabet()
+{
+	var alphaExp = /^[a-zA-Z0-9]+$/;
+	alpha=document.getElementById('Alphabet');
+	if(alpha.value.match(alphaExp))
+	{
+	return true;
+	}
+	else
+	{
+		alert('enter only alpha numeric');
+		alpha.focus();
+		return false;
+	}
+}
+
+
+</script>
+</head>
+<body>
+<form>
+Alpha Numeric only: <input type='text' id='Alphabet'/>
+<input type='button' onclick="isAlphabet()" value='Check Field' />
+</form>
+</body>
+	</html>
+
+

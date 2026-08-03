@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+<script>
+function function1() {
+    var myElement = document.createElement("div");
+    myElement.style.width = "600px";
+    myElement.style.height = "200px";
+    myElement.style.backgroundColor = "blue";
+
+    document.getElementById("myBody").appendChild(myElement);
+}
+</script>
+</head>
+
+<body id="myBody">
+    <button onclick="function1()">Append child</button>
+</body>
+</html>

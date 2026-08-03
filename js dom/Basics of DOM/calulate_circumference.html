@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Circle Circumference</title>
+</head>
+<body>
+
+    <h1>Enter radius of circle</h1>
+
+    <input type="text" id="txt1"><br><br>
+
+    <button id="submit">Submit</button>
+
+    <h3 id="res"></h3>
+
+    <script>
+        const pi = 3.14;
+        let radius;
+        let circumference;
+
+        const submit = document.getElementById("submit");
+
+        submit.onclick = function ()
+         {
+            radius = Number(document.getElementById("txt1").value);
+            circumference = 2 * pi * radius;
+            document.getElementById("res").textContent = "Circumference = " + circumference;
+        };
+    </script>
+
+</body>
+</html>

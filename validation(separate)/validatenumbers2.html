@@ -1,0 +1,28 @@
+	<html>
+    <head>
+    <script type="text/javascript">
+function isNumeric()
+{
+	var numericExpression = /^[0-9]+$/;
+number=	document.getElementById('numbers');
+	if(number.value.match(numericExpression))
+	{
+	return true;
+	}
+	else
+	{
+		alert('Enter Numbers Only ');
+		number.focus();
+		return false;
+	}
+}
+
+</script>
+</head>
+<body>
+<form>
+Numbers Only: <input type='text' id='numbers'/>
+<input type='button' onclick="isNumeric()" value='Check Field' />
+</form>
+</body>
+	</html>

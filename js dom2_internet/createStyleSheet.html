@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Load CSS Dynamically</title>
+
+</head>
+<body>
+
+Hello world!<br>
+<input type="button" value="Create style sheet" onclick="function1()">
+
+</body>
+
+    <script>
+        function function1() 
+        {
+            const link = document.createElement("link");
+            link.rel = "stylesheet";
+            link.href = "yourstyle.css";
+            document.head.appendChild(link);
+        }
+    </script>
+</html>

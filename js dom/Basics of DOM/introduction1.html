@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p class="myclass">this is a paragraph </p>
+    <h1 id="myid">welcome</h1>
+    <div class="fruits">Oranges</div>
+    <div class="fruits">Apples</div>
+    <div class="fruits">Bannass</div>
+    <h4>vegetables</h4>
+    <ul>
+        <li>crarots</li>
+        <li>beetroots</li>
+        <li>brinjal</li>
+    </ul>>
+      <h4>root vegetables</h4>
+    <ul>
+        <li>brocolii</li>
+        <li>tomatoes</li>
+        <li>onions</li>
+    </ul>
+
+<script>
+document.body.style.backgroundColor = "green";
+
+const username = "bro";
+
+const welcome = document.getElementById("myid");
+
+welcome.textContent += " welcome " + (username === "" ? "guest" : username);
+
+welcome.style.color = "yellow";
+welcome.style.backgroundColor = "blue";
+welcome.style.textAlign = "center";
+
+
+const fruits = document.getElementsByClassName("fruits");
+
+for(let fruit of fruits)
+{
+    fruit.style.backgroundColor = "gray";
+}
+
+Array.from(fruits).forEach(fruit =>
+{
+    fruit.style.backgroundColor = "orange";
+});
+
+
+const h4elements = document.getElementsByTagName("h4");
+
+for(let h4 of h4elements)
+{
+    h4.style.backgroundColor = "yellow";
+}
+
+
+const list = document.getElementsByTagName("li");
+
+for(let listelement of list)
+{
+    listelement.style.backgroundColor = "violet";
+}
+
+
+const element = document.querySelector(".fruits");
+
+element.style.backgroundColor = "purple";
+
+</script>
+
+
+</body>
+</html>

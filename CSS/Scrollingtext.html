@@ -1,0 +1,23 @@
+<HTML> 
+<body > 
+<form name="msgtest"> 
+<input type="text" name="welcome"  size=30> 
+</form> 
+<script language="Javascript"> 
+<!-- 
+var ScrollMsg= "Welcome to webgimmicks.com ........" 
+var CharacterPosition=0; 
+ var spacer = "...    "; 
+function StartScrolling() { 
+document.msgtest.welcome.value=ScrollMsg.substring(CharacterPosition,ScrollMsg.length)+
+ScrollMsg.substring(0, CharacterPosition); 
+CharacterPosition++; 
+if(CharacterPosition > ScrollMsg.length) CharacterPosition=0; 
+// Set a Timer to call StartScrolling() at an interval 
+window.setTimeout("StartScrolling()",150); }
+StartScrolling();
+// -->
+</script> 
+</body> 
+</html>
+

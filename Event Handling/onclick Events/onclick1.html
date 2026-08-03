@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+ <style>
+    
+      #test
+      {
+        width:600px;
+        height:100px;
+        background-color:orange;
+        border:2px solid black
+      }
+   </style>
+
+<body>
+<h1>JavaScript HTML Events</h1>
+<h2>The onclick Attribute</h2>
+
+<button onclick="document.getElementById('demo').innerHTML=Date()">Time is ? </button>
+<button onclick = "this.style.color='red'"> Click Me </button><br>
+<button onclick = "handleClick()"> Change Div Color </button>
+<button onclick="alert(this.innerHTML)">Click me</button>
+ <div id = "test">this is a paragraph  </div> <br>
+<p id="demo"></p>
+<input type="button" id="elem" onclick="alert('Before')" value="Click me">
+<script>
+ elem.onclick = function() { // overwrites the existing handler
+    alert('After'); // only this will be shown
+  };
+
+
+
+   function handleClick(event)
+    {
+         var test = document.getElementById("test");
+         test.style.color="blue"
+         test.style.backgroundColor = "red";
+
+      }
+
+  let button = document.querySelector("btn1");
+  button.addEventListener("click", once);
+  function once() 
+  {
+    button.removeEventListener("click", once);
+  }
+
+  
+
+</script>
+
+
+
+</body>
+</html>

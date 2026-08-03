@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="utf-8">
+   <title>DOM Manipulation in Javascript</title>
+</head>
+<body>
+   <div id="test">
+<h1 id="title">javascript!</h1>
+<p id="hi">Hello.</p>
+</div>
+<button type="button" onclick="getContents()">Get Contents</button>
+<button type="button" onclick="setContents()">Set Contents</button>
+<script>
+function getContents()
+ {
+// Getting inner HTML contents
+var contents = document.getElementById("test").innerHTML;
+alert(contents); // Outputs inner html contents
+}
+function setContents() 
+{
+// Setting inner HTML contents
+var mainDiv = document.getElementById("test");
+mainDiv.innerHTML = "<p>This paragraph was inserted using the setContents().</p>";
+} 
+</script>
+</body>
+</html>

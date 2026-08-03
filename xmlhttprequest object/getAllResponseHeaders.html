@@ -1,0 +1,21 @@
+<html>
+<body>
+<script type="text/javascript">
+
+request=new XMLHttpRequest();
+request.onreadystatechange=
+function()
+{
+if(request.readyState==4)
+{
+//) getAllResponseHeaders
+var x=request.getAllResponseHeaders();
+alert(x);
+}
+}
+request.open("get","books.xml");
+request.send(null);
+
+</script>
+</body>
+</html>

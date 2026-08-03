@@ -1,0 +1,40 @@
+<html>
+<head>
+  <title>JavaScript Unleashed</title>
+    <script type="text/javascript">
+	//sfile="D:\javascript worked examples 2\javascript embed sounds\akasha.3gp";
+  function pause(obj) 
+	{
+   
+
+      window.location.href=sfile;
+    }
+	
+  function stop(obj) 
+	{
+   
+
+      window.location.href=sfile;
+    }
+  </script>
+</head>
+<body>
+  <h2>
+    Embedded Sounds in JavaScript
+
+  </h1>
+  <embed mastersound name="sound1" src="akasha.3gp" volume="100" hidden="true"
+    autostart="false">
+  <hr>
+ <h1> Clicking the Play button,you will be able year song Akash song from Akash film
+  the sound.</h1>
+  <hr>
+  <form name="form1">
+    <input type="button" value="Play" onclick="document.sound1.play();">
+    <input type="button" value="Pause" onclick="document.sound1.pause();">
+    <input type="button" value="Stop" onclick="document.sound1.stop();">
+  </form>
+</body>
+</html>
+
+

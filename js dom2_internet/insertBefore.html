@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<button id="myButton" onclick="function1()">Insert element</button>
+
+<div id="myDiv" style="width:300px; height:200px; border:1px solid black;">
+    college
+</div>
+
+
+
+</body>
+<script>
+function function1() {
+    var myElement = document.createElement("div");
+    myElement.style.width = "300px";
+    myElement.style.height = "200px";
+    myElement.style.backgroundColor = "blue";
+
+    document.getElementById("myDiv").appendChild(myElement);
+}
+</script>
+</html>

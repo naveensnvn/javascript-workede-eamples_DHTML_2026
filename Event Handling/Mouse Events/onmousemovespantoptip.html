@@ -1,0 +1,65 @@
+<html>
+<head>
+<style>
+body
+{
+background:#000000;
+color:#00FF00;
+font-weigth:bold;
+}
+
+a
+{
+color:#CCCCCC;
+}
+</style>
+
+<script type="text/javascript">
+/*function cursor(text)
+{
+trail.innerHTML=text;
+trail.style.visibility="visible";
+trail.style.position="absolute";
+trail.style.left=event.clientX+10;
+trail.style.top=event.clientY;
+} */
+function cursor(text)
+{
+trail.innerHTML=text;
+trail.style.visibility="visible";
+trail.style.position="absolute";
+trail.style.left=event.clientX+10;
+trail.style.top=event.clientY; 
+}
+
+/*function hidecursor()
+{
+trail.style.visibility="hidden";
+}*/
+function hidecursor()
+{
+trail.style.visiblity="hidden";
+
+}
+
+</script>
+
+</head>
+<body>
+
+<h1>Mouse over these links</h1>
+
+<!--<a href="/default.asp" onmousemove="cursor('Visit W3Schools.com')" onmouseout="hidecursor()">W3Schools.com</a><br />
+<a href="http://www.altavista.com" onmousemove="cursor('Go to AltaVista')" onmouseout="hidecursor()">AltaVista</a><br />
+<a href="http://www.yahoo.com" onmousemove="cursor('Search with Yahoo!')" onmouseout="hidecursor()">Yahoo!</a><br />
+
+<span id="trail" style="visibility:hidden">Hello</span> -->
+<a href="W3Schools.htm" onmousemove="cursor('Visit W3Schools.com')" onmouseout="hidecursor()">Visit W3Schools.com</a><br/>
+<a href="Microsoft.htm" onmousemove="cursor('Visit Microsoft.com')"onmouseout="hidecursor()">Visit Microsoft.com</a><br/>
+<a href="AOL.com - Netscape.htm" onmousemove="cursor('Visit Netscape.com')" onmouseout="hidecursor()">Visit Netscape.com</a><br/>
+<span id="trail" style="visiblity:hidden">Hello </span>
+
+
+</body>
+</html>
+

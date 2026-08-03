@@ -1,0 +1,44 @@
+<script Language="JavaScript">
+<!--
+function Form1_Validator(theForm)
+{
+
+
+
+// only allow numbers to be entered
+var checkOK = "0123456789";
+var checkStr = theForm.numbers.value;
+var allValid = true;
+var allNum = "";
+for (i = 0;  i < checkStr.length;  i++)
+{
+ch = checkStr.charAt(i);
+for (j = 0;  j < checkOK.length;  j++)
+if (ch == checkOK.charAt(j))
+break;
+if (j == checkOK.length)
+{
+allValid = false;
+break;
+}
+if (ch != ",")
+allNum += ch;
+}
+if (!allValid)
+{
+alert("Please enter only digit characters in the \"numbers\" field.");
+theForm.numbers.focus();
+return (false);
+}
+}
+//--></script>
+
+<form  method="POST" onsubmit="return Form1_Validator(this)" name="Form1">
+<input type="submit" name="Submit" value="Submit"><p>
+Numbers:</strong>
+	<input type="text" size="3" maxlength="3" name="numbers"><br>
+	2 checks: Can't be blank. Only numbers 0-9 accepted.<p>
+
+<input type="submit" name="Submit" value="Submit">
+<input type="reset" name="Reset" value="Reset"><p>
+</form>

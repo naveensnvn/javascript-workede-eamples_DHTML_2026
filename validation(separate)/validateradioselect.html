@@ -1,0 +1,74 @@
+<html>
+<head>
+<title></title>
+<head>
+<script type="text/javascript">
+
+function isChosen(select) 
+{
+    if (select.selectedIndex == 0) 
+	{
+        alert("Please make a choice from the list.");
+        return false;
+    } 
+	else 
+	{
+        return true;
+    }
+}
+
+
+function isValidRadio(radio)
+ {
+    var valid = false;
+    for (var i=0;i <radio.length;i++) 
+	{
+        if (radio[i].checked)
+		{
+            return true;
+        }
+    }
+    alert("Make a choice from the radio buttons.");
+    return false;
+} 
+
+
+// batch validation router
+function validateForm(form) 
+{
+
+ if (isChosen(form.continent))
+{
+ if (isValidRadio(form.accept)) 
+{
+ return true;
+}
+} 
+return false;
+}
+</script>
+</head>
+<body>
+<h1>Form Validations</h1>
+<hr /> 
+<form method="GET"  name="sampleForm"  onsubmit="return validateForm(this)">
+
+        Your Region: 
+        <select name="continent" id="continent">
+            <option value="" selected>Choose One:</option>
+            <option value="Africa">Africa</option>
+            <option value="Asia">Asia</option>
+            <option value="Australia">Australia/Pacific</option>
+            <option value="Europe">Europe</option>
+            <option value="North America">North America</option>
+            <option value="South America">South America</option>
+        </select>
+        <br>
+        Licensing Terms: 
+        <input type="radio" name="accept" id="accept1" value="agree" />I agree
+        <input type="radio" name="accept" id="accept2" value="refuse" />I do not agree
+        <br>
+        <input type="reset" /> <input type="submit" />
+</form>
+</body>
+</html>

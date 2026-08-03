@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="parent">this is div parent
+  <button id="child">Click Me</button>
+
+  <button id="elem">Click me</button>
+</div>
+<script>
+let obj = 
+{
+    handleEvent(event)
+    {
+      alert(event.type + " at " + event.currentTarget);
+    }
+  };
+
+  elem.addEventListener('click', obj);
+
+
+
+  document.getElementById("parent").addEventListener("click", function () 
+  {
+    alert("Parent clicked!");
+  });
+
+  document.getElementById("child").addEventListener("click", function () 
+  {
+    alert("Child clicked!");
+  });
+
+  /*document.getElementById("child").addEventListener("click", function (event) {
+  alert("Child clicked!");
+
+  event.stopPropagation(); // Prevents event from bubbling up to parent
+}); */
+
+</script>  
+</body>
+</html>

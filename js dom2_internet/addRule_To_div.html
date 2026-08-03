@@ -1,0 +1,37 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<style id="myS">
+.one {
+    font-family: Verdana;
+    font-size: 14pt;
+}
+</style>
+
+<script>
+function function1() {
+    let sheet = document.styleSheets[0];
+
+    sheet.insertRule("div { color: white; background-color: red; }", sheet.cssRules.length);
+    sheet.insertRule("h1 { color: green; background-color: yellow; }", sheet.cssRules.length);
+    sheet.insertRule("p { color: blue; background-color: orange; }", sheet.cssRules.length);
+    sheet.insertRule("#heading2 { color: pink; background-color: violet; }", sheet.cssRules.length);
+}
+</script>
+</head>
+
+<body>
+
+<div>This is a sample text.</div>
+
+<h1 id="heading">This is Heading 1</h1>
+<h1 id="heading2">This is Heading 2</h1>
+
+<p id="para1">This is new paragraph.</p>
+<p id="para2">This is another paragraph.</p>
+
+<button onclick="function1()">Add New Rule</button>
+
+</body>
+</html>

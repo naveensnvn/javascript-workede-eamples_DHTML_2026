@@ -1,0 +1,27 @@
+<html>
+<head>
+<script language="JavaScript">
+var myWindow;
+// Open a window and center it
+
+function openCenteredWindow() {
+url="windowclose.html";
+    var width = 400;
+    var height = 300;
+    var left = parseInt((screen.availWidth/2) - (width/2));
+    var top = parseInt((screen.availHeight/2) - (height/2));
+    var windowFeatures = "width=" + width + ",height=" + height + ",status,resizable,left=" + left + ",top=" + top + "screenX=" + left + ",screenY=" + top;
+    myWindow = window.open(url, "subWind", windowFeatures);
+}
+
+
+
+
+</script>
+</head>
+<body>
+<form name="form1">
+<INPUT TYPE="button" VALUE="Close it if Still Open" onClick="openCenteredWindow()"/>
+</form>
+</body>
+</html>

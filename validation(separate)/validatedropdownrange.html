@@ -1,0 +1,76 @@
+<script Language="JavaScript">
+<!--
+function Form1_Validator(theForm)
+{
+
+// check if no drop down or first drop down is selected, if so, invalid selection
+if (theForm.rangefrom.selectedIndex <= 0)
+{
+alert("Please select a valid number in the range \"From\" field.");
+theForm.rangefrom.focus();
+return (false);
+}
+
+// check if no drop down or first drop down is selected, if so, invalid selection
+if (theForm.rangeto.selectedIndex <= 0)
+{
+alert("Please select a valid number in the range \"To\" field.");
+theForm.rangeto.focus();
+return (false);
+}
+
+// require that the To Field be greater than or equal to the From Field
+var chkVal = theForm.rangeto.value;
+var chkVal2 = theForm.rangefrom.value;
+if (chkVal != "" && !(chkVal >= chkVal2))
+{
+alert("The \"To\" value must be greater than or equal to (>=) the \"From\" value.");
+theForm.rangeto.focus();
+return (false);
+}
+
+}
+//--></script>
+
+<form  method="POST" onsubmit="return Form1_Validator(this)" name="Form1">
+<input type="submit" name="Submit" value="Submit"><p>
+
+
+
+
+
+Range From:
+		<select NAME="rangefrom">
+		<option VALUE="0" selected>
+		<option VALUE="1">1
+		<option VALUE="2">2
+		<option VALUE="3">3
+		<option VALUE="4">4
+		<option VALUE="5">5
+		<option VALUE="6">6
+		<option VALUE="7">7
+		<option VALUE="8">8
+		<option VALUE="9">9
+		</select>
+
+	To:
+		<select NAME="rangeto">
+		<option VALUE="0" selected>
+		<option VALUE="1">1
+		<option VALUE="2">2
+		<option VALUE="3">3
+		<option VALUE="4">4
+		<option VALUE="5">5
+		<option VALUE="6">6
+		<option VALUE="7">7
+		<option VALUE="8">8
+		<option VALUE="9">9
+		</select><br>
+3 checks: Must select at least one option from both the From and the To fields.
+The FROM value must be less than or equal to the TO value.<p>
+
+
+
+<input type="submit" name="Submit" value="Submit">
+<input type="reset" name="Reset" value="Reset"><p>
+</form>

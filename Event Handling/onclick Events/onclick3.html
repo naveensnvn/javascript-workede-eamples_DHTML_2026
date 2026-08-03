@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <p id="demo">div1</p>
+  <p id="demo1">div1</p>
+
+ <button onclick="myfunction()">Click Me</button>"
+ <button id="btn1">Click Me 2</button>
+  <button id="btn2">Click Me 2</button>
+ <script>
+btn1=document.getElementById('btn1')
+btn1.addEventListener('click', function(event) 
+{
+  alert('Mouse coordinates:', event.clientX, event.clientY);
+});
+
+
+let btn = document.querySelector('#btn2');
+
+btn2.addEventListener('click', function(event) {
+    alert(event.type); // 'click'
+});
+
+
+  
+function myfunction()
+{
+    document.getElementById('demo').innerHTML="<h1>welcome to javascript tutorials</h1>"
+}
+document.getElementById('demo1').onclick=function()
+{
+    fun()
+}
+function fun()
+{
+    document.getElementById('demo').innerText="you have clicked on div"
+}
+ </script>
+</body>
+</html>

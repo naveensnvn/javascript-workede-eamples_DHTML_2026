@@ -1,0 +1,33 @@
+<html>
+<head>
+<title>Preloading Images</title>
+<script type="text/javascript">
+
+var IMAGE_PATHS = [];
+IMAGE_PATHS[0] = "Images/table.jpg";
+IMAGE_PATHS[1] = "Images/chair.jpg";
+
+var IMAGE_CACHE = [];
+
+for (var i=0; i<IMAGE_PATHS.length; i++) {
+ IMAGE_CACHE[i] = new Image();
+ IMAGE_CACHE[i].src = IMAGE_PATHS[i];
+}
+
+function imageRollover(img, imgSrc) {
+ img.src = imgSrc;
+}
+</script>
+</head>
+<body>
+<div style="text-align:center;">
+<h1>Simple Image Rollover Function</h1>
+<img name="Banner" src="Images/fan.jpg" border="0" height="350" width="350"   onmouseover="imageRollover(this, 'Images/printer.jpg');"
+ onmouseout="imageRollover(this, 'Images/projector.jpg');">
+ 
+  <img name="Bruce" src="Images/p2.jpg" border="0" height="350" width="350"  onmouseover="imageRollover(this, 'Images/bulb.jpg');"  
+  onmouseout="imageRollover(this, 'Images/chair.jpg');">
+<p>Who are you calling simple?</p>
+</div>
+</body>
+</html>

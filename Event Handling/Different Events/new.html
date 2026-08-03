@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+<script>
+window.addEventListener("beforeunload", function (event) 
+{
+    event.preventDefault();
+    event.returnValue = "";
+});
+</script>
+</head>
+<body>
+    <p>You will be warned before leaving this page.</p>
+</body>
+</html>

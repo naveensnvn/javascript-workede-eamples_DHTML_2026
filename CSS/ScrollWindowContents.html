@@ -1,0 +1,122 @@
+<html> 
+<head> 
+   <meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1"> 
+   <title>Scroll Window Contents </title> 
+</head> 
+<body bordor="0" onLoad="setInterval('ScrollWindowContents()',60)"> 
+<script language="JavaScript1.2"> 
+var WindowPostion=0 
+var ToggleVariable=1 
+var ScrollPosition1=0 
+var ScrollPosition2=-1
+function ScrollWindowContents(){ 
+//Get window position from window property 
+if (navigator.appName == "Microsoft Internet Explorer") 
+// window position if browser is IE 
+WindowTopPosition=document.body.scrollTop 
+else 
+// window position if browser is Netscape 
+WindowTopPosition=window.pageYOffset
+//Keep ToggleVariable switching between 1 and 0 
+if (ToggleVariable==0) 
+ToggleVariable=1 
+else 
+ToggleVariable=0
+if (ToggleVariable==0) 
+ScrollPosition1=WindowTopPosition 
+else 
+ScrollPosition2=WindowTopPosition
+// ScrollPostion1 will be equal to ScrollPosition2 when end of the page has been reached 
+if (ScrollPosition1!=ScrollPosition2){ // ScrollPostion1 NOT equal to ScrollPosition2, means more to scroll ! 
+if (navigator.appName == "Microsoft Internet Explorer") 
+WindowPostion=document.body.scrollTop+1 
+else 
+WindowPostion=window.pageYOffset+1 
+window.scroll(0,WindowPostion) 
+} 
+else{ 
+// ScrollPostion1 will be equal to ScrollPosition2 when end of the page has been reached 
+WindowPostion=0 
+window.scroll(0,WindowPostion) 
+} 
+} 
+ 
+</script> 
+Paragraph 1:<BR> 
+Line 1 
+<BR> 
+Line 2 
+<BR> 
+Line 3 
+<BR> 
+Line 4 
+<BR> 
+Line 5
+<BR><BR><BR><BR><BR><BR> 
+Paragraph 2:<BR> 
+Line 1 
+<BR> 
+Line 2 
+<BR> 
+Line 3 
+<BR> 
+Line 4 
+<BR> 
+Line 5 
+ 
+<BR><BR><BR><BR><BR><BR> 
+Paragraph 3:<BR> 
+Line 1 
+<BR> 
+Line 2 
+<BR> 
+Line 3 
+<BR> 
+Line 4 
+<BR> 
+Line 5
+<BR><BR><BR><BR><BR><BR> 
+Paragraph 4:<BR> 
+Line 1 
+<BR> 
+Line 2 
+<BR> 
+Line 3 
+<BR> 
+Line 4 
+<BR> 
+Line 5 
+  
+ 
+<BR><BR><BR><BR><BR><BR> 
+Paragraph 5:<BR> 
+Line 1 
+<BR> 
+Line 2 
+<BR> 
+Line 3 
+<BR> 
+Line 4 
+<BR> 
+Line 5 
+  
+ How it works ? 
+The object window has a property to scroll a page up or scroll down by x lines. For IE, this property can be accessed by <br/>
+window.body.scrollTop. For Netscape, the scrolling position can be accessed by  window.pageYOffset. <br/>
+Here's the logic behind the scroll: 
+1> ScrollWindowContents() is the function which does the scrolling. A timer is set to call the ScrollWindowContents() function repeatedly :  <br/>
+<body border="0" onLoad="setInterval('ScrollWindowContents()',60)">
+2> Have a boolean variable ToggleVariable  which toggles between 1 and 0. Also, keep 2 variables ScrollPosition1 and ScrollPosition2 that will keep track of window's current scroll position <br/>
+3> Keep track of window's scroll position  <br/>
+For IE : window.body.scrollTop  <br/>
+For Netscape :  window.pageYOffset. <br/>
+4> Increment window's scroll position by adding 1 and assign it to either ScrollPosition1 or ScrollPosition2  <br/>
+depending on the toggle variable. When end of page is reached, both ScrollPosition1 and ScrollPosition2   <br/>
+will be having same values. At this point, reset scroll position to 0 , which will bring back to top of the page. 
+ 
+
+  
+  
+ 
+</body> 
+</html> 

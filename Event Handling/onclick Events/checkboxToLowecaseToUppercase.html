@@ -1,0 +1,48 @@
+<html>
+<head>
+<script type="text/javascript">
+function convertToUcase()
+{
+//document.getElementById("fname").value=document.getElementById("fname").value.toUpperCase()
+//document.getElementById("lname").value=document.getElementById("lname").value.toUpperCase()
+var a=document.getElementById("fname").value;
+document.forms[0].fname.value=a.toUpperCase();
+var b=document.getElementById("lname").value;
+document.getElementById("lname").value=b.toUpperCase();
+
+
+}
+function convertToLcase()
+{
+var a=document.getElementById("fname").value;
+document.forms[0].fname.value=a.toLowerCase();
+var b=document.getElementById("lname").value;
+document.getElementById("lname").value=b.toLowerCase();
+}
+function check()
+{
+if(document.forms[0].chk.checked==true)
+{
+convertToUcase();
+}
+else
+{
+convertToLcase();
+}
+}
+</script>
+</head>
+
+<body>
+<form name="form1">
+First name: <input type="text" id="fname" size="20" />
+<br /><br />
+Last name: <input type="text" id="lname" size="20" />
+<br /><br />
+Convert to upper case 
+<input type="checkBox"id="chk" onclick="check()">
+</form>
+</body>
+
+</html>
+

@@ -1,0 +1,18 @@
+<html>
+<head>
+<title>The Backslash in RegExp</title>
+</head>
+<body>
+<script type="text/javascript">
+
+
+var regex=/\s\*/g;
+var str="this *is *a *test *string";
+document.write(str);
+document.write("<br/>");
+// search * in global(multiple times)
+var resultString=str.replace(regex,'-');
+document.write(resultString);
+</script>
+</body>
+</html>

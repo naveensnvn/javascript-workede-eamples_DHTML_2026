@@ -1,0 +1,21 @@
+<html>
+<head>
+<script type="text/javascript">
+function moveover()
+{
+document.getElementById('image').src="owl.jpg";
+}
+function moveback()
+{
+document.getElementById('image').src="catanddog.jpg";
+}
+</script>
+</head>
+
+<body>
+
+<b>Mouse over the image</b><br />
+<img id="image" src="catanddog.jpg" onmouseover="moveover()" onmouseout="moveback()" width="250" height="250" />
+
+</body>
+</html>

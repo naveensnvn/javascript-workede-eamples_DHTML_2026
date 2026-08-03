@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>
+        HTML DOM onkeyup Event
+    </title>
+</head>
+
+<body>
+    Enter your name:
+    <input type="text" id="gfg" onkeyup="myFunction()">
+    <p>
+        My name is: <span id="gfg1"></span>
+    </p>
+
+    <script>
+        function myFunction() {
+            let x = document.getElementById("gfg").value;
+            document.getElementById("gfg1").innerHTML = x;
+            document.getElementById("gfg").style.color = 'white';
+            document.getElementById("gfg").style.backgroundColor = 'red';
+        }
+    </script>
+
+</body>
+
+</html>

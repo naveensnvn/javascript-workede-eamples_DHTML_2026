@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<div.co<div.continer<>, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="container">
+        <div class="box">
+            i am box 
+        </div>
+
+    </div>
+    <button id="btnsubmit" >click here</button>
+</body>
+<script>
+    let btn=document.getElementById("btnsubmit")
+    btn.addEventListener("click",()=>
+    {
+        document.querySelector(".box").innerHTML="<b>you have clicked "
+    })
+    btn.addEventListener("dblclick",()=>
+    {
+         document.querySelector(".box").innerHTML="<b>you have double  clicked "
+    })
+    btn.addEventListener("mouseover",()=>
+    {
+        document.querySelector(".box").innerHTML="<b> mouse over "
+    })
+    
+    btn.addEventListener("mouseout",()=>
+    {
+        document.querySelector(".box").innerHTML="<b> mouse out "
+    })
+     btn.addEventListener("keydown",()=>
+    {
+        document.querySelector(".box").innerHTML="<b>keydown "
+    })
+     btn.addEventListener("keyup",()=>
+    {
+        document.querySelector(".box").innerHTML="<b> key up "
+    })
+     btn.addEventListener("contextmenu", (e) => 
+      {
+    e.preventDefault(); // Prevent the browser's context menu
+    document.querySelector(".box").innerHTML = "<b>Right click disabled</b>";
+  });
+
+</script>
+</html>

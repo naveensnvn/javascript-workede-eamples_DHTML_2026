@@ -1,0 +1,82 @@
+
+<html>
+<head>
+<script type="text/javascript">
+	
+function hide1(obj)
+{
+document.getElementById(obj).style.visibility="hidden";
+}
+ 
+function show1(obj)
+{
+
+document.getElementById(obj).style.visibility = "visible";
+}
+	function hide2(obj)
+	{
+	document.getElementById(obj).style.display="none";
+	
+	}
+function show2(obj)
+{
+document.getElementById(obj).style.display="inline";
+//document.getElementById(obj).style.display = "inline";
+}
+ 
+	
+function show3(obj,prop) 
+{
+		
+if(prop == "block") 
+{
+			
+//document.getElementById(obj).style.display = "block";
+document.getElementById(obj).style.display="block";
+		
+}
+		
+else if(prop == "inline") 
+{
+			
+//document.getElementById(obj).style.display = "inline";
+document.getElementById(obj).style.display="inline";
+
+		
+}
+
+	
+}
+
+
+
+ 
+ 
+</script>
+</head>
+<body>
+
+<input type="text" name="txtname1" value="TextBox1">
+<input type="text" name="txtname2" value="TextBox2">
+Visible<br/>
+<input type="button" value="Hide TextBox"  onclick="hide1('txtname1');">
+<input type="button" value="Show TextBox" onclick="show1('txtname1');" /><br /><br />
+Display:<br />
+<input type="button" value="Hide Element - TextBox1" onClick="hide2('txtname1');" />
+<input type="button" value="Show Element - TextBox1" onClick="show2('txtname1');" /><br /><br />
+ 
+Paragraph Show<br />
+<input type="button" value="Show Element With Paragraph - TextBox2" onClick="show3('txtname1','block');" />  
+<!-- <input type="text" name="txtname" id="txtname" value="TextBox1" />
+<input type="text" name="txtname1" id="txtname1" value="TextBox2" /><br />
+Visible:<br />
+<input type="button" value="Hide Element - TextBox1" onClick="hide1('txtname');" />
+<input type="button" value="Show Element - TextBox1" onClick="show1('txtname');" /><br /><br />
+Display:<br />
+<input type="button" value="Hide Element - TextBox1" onClick="hide2('txtname');" />
+<input type="button" value="Show Element - TextBox1" onClick="show2('txtname');" /><br /><br />
+ 
+Paragraph Show<br />
+<input type="button" value="Show Element With Paragraph - TextBox2" onClick="show3('txtname','block');" />  -->
+</body>
+</html>

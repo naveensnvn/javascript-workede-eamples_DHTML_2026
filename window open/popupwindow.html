@@ -1,0 +1,18 @@
+<html>
+<head>
+<title>X/Y Marks the Spot</title>
+<script type="text/javascript">
+function mouseDown() 
+// X/Y Marks the Spot for a popup window (IE)
+{
+  var locString = "X = " + window.event.screenX + " Y = " + window.event.screenY;
+  document.write(locString);
+}
+
+document.onmousedown=mouseDown;
+</script>
+
+</head>
+<body>
+</body>
+</html>

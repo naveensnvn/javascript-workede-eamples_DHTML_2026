@@ -1,0 +1,73 @@
+<script Language="JavaScript">
+<!--
+function Form1_Validator(theForm)
+{
+
+// check if more than 5 options are selected
+// check if less than 1 options are selected
+var numSelected = 0;
+var i;
+for (i = 0;  i < theForm.province.length;  i++)
+{
+if (theForm.province.options[i].selected)
+numSelected++;
+}
+if (numSelected > 5)
+{
+alert("Please select at most 5 of the \"province\" options.");
+theForm.province.focus();
+return (false);
+}
+if (numSelected < 1)
+{
+alert("Please select at least 1 of the \"province\" options.");
+theForm.province.focus();
+return (false);
+}
+
+}
+//--></script>
+
+<form  method="POST" onsubmit="return Form1_Validator(this)" name="Form1">
+<input type="submit" name="Submit" value="Submit"><p>
+
+Select 1-5 Provinces: (0 or more than 5 not allowed)<br>		
+	<select NAME="province" size="5" MULTIPLE>
+		<option value="AB">
+		Alberta, Canada
+		</option>
+		<option value="BC">
+		British Columbia, Canada
+		</option>
+		<option value="MB">
+		Manitoba, Canada
+		</option>
+		<option value="NB">
+		New Brunswick, Canada
+		</option>
+		<option value="NF">
+		Newfoundland, Canada
+		</option>
+		<option value="NS">
+		Nova Scotia, Canada
+		</option>
+		<option value="ON">
+		Ontario, Canada
+		</option>
+		<option value="PE">
+		Prince Edward Island, Canada
+		</option>
+		<option value="PQ">
+		Quebec, Canada
+		</option>
+		<option value="SK">
+		Saskatchewan, Canada
+		</option>
+		<option value="YT">
+		Yukon - N.W.T., Canada
+		</option>
+	</select>
+
+<input type="submit" name="Submit" value="Submit">
+<input type="reset" name="Reset" value="Reset"><p>
+</form>

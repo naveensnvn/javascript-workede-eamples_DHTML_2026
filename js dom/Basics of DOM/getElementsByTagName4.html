@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Learning About Nodes</title>
+
+</head>
+
+<body> 
+  <h1>Shark World</h1>
+<h1>great white shart</h1>
+  <p>this is para1</p>
+<p>this is para2</p>
+
+  <h2>Types of Sharks</h2>
+  <ul>
+    <li>Hammerhead</li>
+    <li>Tiger</li>
+    <li>Great White</li>
+  </ul>
+   <ul>
+    <li>apples</li>
+    <li>oranges</li>
+    <li>grapes/li>
+  </ul>
+ 
+  <button id="btnsubmit" onclick="func()">click here</button>
+ <p id="result">this result</p>
+  <p id="result2">this result</p>
+</body>
+
+<script>
+   
+function func()
+ {
+    alert("hello");
+
+    const h1 = document.getElementsByTagName("h1")[0];
+    const p = document.getElementsByTagName("p")[0];
+    const ul = document.getElementsByTagName("ul")[0];
+
+    const h2 = document.getElementsByTagName("h1")[1];
+    const p2 = document.getElementsByTagName("p")[1];
+    const u2 = document.getElementsByTagName("ul")[1];
+
+
+    document.getElementById("result").innerHTML = h1.textContent + "\n" + p.textContent + "\n" + ul.textContent;
+    document.getElementById("result2").innerHTML = h2.textContent + "<br/>" + p2.textContent + "</br>" + u2.textContent;
+}
+
+
+</script>
+
+</html>

@@ -1,0 +1,51 @@
+<head> 
+<SCRIPT LANGUAGE="JavaScript">
+<!-- begin
+var MsgPosition =0; 
+//var ArrayItems=Array("CNN","infoseek","IBM","Yahoo","Excite","WEBGIMMICKS"); 
+
+var ArrayItems=Array("CNN","infoseek","IBM","Yahoo","Excite","WEBGIMMICKS");
+
+VAR URLArray=Array("http://www.cnn.com","http://www.infoseek.com",
+"http://www.ibm.com","http://www.yahoo.com","http://www.excite.com"
+"http://www.webgimmicks.com");
+
+//var URLArray=Array("http://www.cnn.com", "http://www.infoseek.com", 
+ // "http://www.ibm.com","http://www.yahoo.com","http://www.excite.com", 
+ //"http://www.webgimmicks.com")
+/*function StartRotating() 
+{ 
+ (MsgPosition <ArrayItems.length-1) ? MsgPosition++  : MsgPosition=0; 
+ document.forms[0].elements[0].value=ArrayItems[MsgPosition];
+   TimerHandle=window.setTimeout('StartRotating()',1000);
+}  */
+function StartRotating()
+{
+(MsgPosition<ArrayItems.length-1)? MsgPosition++ :MsgPosition=0; 
+document.form[0].elements[0].value=ArrayItems[MsgPosition];
+TimerHandle=window.setTimeout('StartRotating()',1000);
+
+}
+/*function LaunchURL()  
+{ 
+   this.location=URLArray[MsgPosition]; 
+   return (false); 
+}  */
+function LaunchURL()
+{
+   this.location=URLArray[MsgPosition]; 
+   return (false); 
+}
+// end -->
+</SCRIPT>
+</head> 
+<body onload="window.StartRotating()">
+<CENTER><FORM> 
+<INPUT TYPE="button" VALUE="  Rotating button "  NAME="RotateButton" 
+         onclick="window.LaunchURL()"> 
+</FORM></CENTER> 
+If you click this button, it will take you to the corresponding web site ... 
+</body>
+
+
+

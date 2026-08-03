@@ -1,0 +1,37 @@
+<html>
+<head>
+
+<script type="text/javascript">
+var xmlDoc;
+if (window.XMLHttpRequest)
+  {
+  xhttp=new window.XMLHttpRequest();
+  }
+else // Internet Explorer 5/6
+  {
+  xhttp=new ActiveXObject("Microsoft.XMLHTTP");
+  }
+xhttp.open("GET","cd_catalog.xml",false);
+xhttp.send();
+xmlDoc=xhttp.responseXML;
+
+var x=xmlDoc.getElementsByTagName("CD");
+i=0;
+
+function display()
+{
+artist=(x[i].getElementsByTagName("ARTIST")[0].childNodes[0].nodeValue);
+title=(x[i].getElementsByTagName("TITLE")[0].childNodes[0].nodeValue);
+year=(x[i].getElementsByTagName("YEAR")[0].childNodes[0].nodeValue);
+txt="Artist: " + artist + "<br />Title: " + title + "<br />Year: "+ year;
+document.getElementById("show").innerHTML=txt;
+}
+</script>
+</head>
+
+<body onload="display()">
+<div id='show'></div>
+
+</body>
+</html>
+

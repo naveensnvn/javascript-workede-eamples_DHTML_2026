@@ -1,0 +1,23 @@
+<html>
+<head>
+<script type="text/javascript">
+function preferedBrowser()
+{
+var prefer=document.forms[0].browser.value;
+alert("you prefer browsing with : "+prefer);
+}
+</script>
+</head>
+
+<body>
+<form>
+Choose which browse you prefer:
+<select id="browser" onchange="preferedBrowser()">
+<option value="Internet Explorer">Internet Exporer
+<option value="Netscape">Netscape
+</select>
+</form>
+
+
+</body>
+</html>

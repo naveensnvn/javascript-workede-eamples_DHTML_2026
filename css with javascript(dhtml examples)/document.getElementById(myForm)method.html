@@ -1,0 +1,21 @@
+<html>
+<head>
+<script type="text/javascript">
+function showMethod()
+  {
+  var x=document.getElementById("myForm");
+  alert(x.method);
+  //alert(x.method)
+  }
+</script>
+</head>
+<body>
+
+<form id="myForm" method="post">
+Name: <input type="text" size="20" value="Mickey Mouse" />
+<input type="button" onclick="showMethod()" value="Show method" />
+</form>
+
+</body>
+</html>
+

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <div id="div1" class="box">
+        <p>Box1</p>
+    </div>
+
+      <div id="div2" class="box">
+        <p>Box2</p>
+    </div>
+      <div id="div3" class="box">
+        <p>Box3</p>
+    </div>
+      <div id="div4" class="box">
+        <p>Box4</p>
+    </div>
+<button onclick="func()" id="btnsubmit">Submit</button>
+<button onclick="func2()" id="btnsubmit">insert Before</button>
+<button onclick="func3()" id="btnsubmit">insert before using index</button>
+<button onclick="add()" id="btnsubmit">add/remove element</button>
+<button onclick="remove()" id="btnsubmit">add/remove element</button>
+
+</body>
+<script>
+    function func()
+    {
+        //create element 
+        const newelement=document.createElement("h1");
+// assign some texr to element
+        newelement.textContent="this is new heading";
+        newelement.id="mynewid"
+        newelement.style.backgroundColor="green";
+        newelement.style.color="yellow"
+        //add element to dom
+       // document.body.append(newelement)
+       document.body.prepend(newelement)
+       document.getElementById("div2").prepend(newelement)
+         document.getElementById("div3").prepend(newelement)
+        document.getElementById("div3").append(newelement)
+
+   
+
+    }
+ function func2()
+ {
+    alert("hello")
+      //create element 
+        const newelement=document.createElement("h1");
+// assign some texr to element
+        newelement.textContent="this is new heading";
+        newelement.id="mynewid"
+        newelement.style.backgroundColor="green";
+        newelement.style.color="yellow"
+        div2=document.getElementById("div2")
+        document.body.insertBefore (newelement,div2)
+    
+  
+
+ }
+
+function func3()
+{
+    alert("hello")
+            //create element 
+        const newelement=document.createElement("h1");
+// assign some texr to element
+        newelement.textContent="this is new heading";
+        newelement.id="mynewid"
+        newelement.style.backgroundColor="green";
+        newelement.style.color="yellow"
+  const divs=document.querySelectorAll(".box");
+   document.body.insertBefore(newelement,divs[2])
+}
+
+
+function remove()
+{
+const newelement=document.createElement("h1");
+// assign some texr to element
+        newelement.textContent="this is new heading";
+        newelement.id="mynewid"
+        newelement.style.backgroundColor="green";
+        newelement.style.color="yellow"
+        //add element to dom
+        document.getElementById("div2").prepend(newelement)
+document.getElementById('div2').remove(newelement)
+}
+
+</script>
+</html>

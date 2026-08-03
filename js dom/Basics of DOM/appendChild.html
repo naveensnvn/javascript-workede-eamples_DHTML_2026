@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>
+        HTML DOM appendChild() Method
+    </title>
+    <style>
+        h1,
+        h2 {
+            font-weight: bold;
+            color: green;
+        }
+
+        body {
+            margin-left: 130px;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>list </h1>
+    <h2>DOM appendChild() Method</h2>
+    <ul id="unlist1">
+        <li>Computer Network</li>
+        <li>Data Structures using C</li>
+    </ul>
+
+    <button onclick="change()"> Submit
+    </button>
+
+    <script>
+function change()
+{
+  let node = document.createElement("LI");
+let textnode = document.createTextNode("Web Technology");
+ node.appendChild(textnode);
+   document.getElementById("unlist1").appendChild(node);
+ // document.getElementById("unlist1").prepend(node)
+   // document.getElementById("unlist1").after(node)
+   //  document.getElementById("unlist1").before(node)
+
+
+}
+    </script>
+</body>
+
+</html>

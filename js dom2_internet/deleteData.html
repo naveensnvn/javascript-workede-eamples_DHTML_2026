@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<p id="myP">Sample text.</p>
+
+<button onclick="function1()">Remove data</button>
+
+<script>
+function function1() 
+{
+    const myP = document.getElementById("myP");
+
+    const textNode = document.createTextNode("This is the text.");
+
+    myP.replaceChild(textNode, myP.firstChild);
+
+    textNode.deleteData(5, 10);
+}
+</script>
+
+</body>
+</html>

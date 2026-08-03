@@ -1,0 +1,23 @@
+<html>
+<head>
+<script type="text/javascript">
+function moveleft()
+{
+//document.getElementById('image').style.position="absolute";
+//document.getElementById('image').style.left="0";
+document.getElementById('image').style.position="absolute";
+document.getElementById('image').style.left="0";
+}
+function moveback()
+{
+document.getElementById('image').style.position="relative";
+}
+</script>
+</head>
+
+<body>
+
+<img id="image" src="m.jpg" onmouseover="moveleft()" onmouseout="moveback()" width="250" height="250" />
+
+</body>
+</html>

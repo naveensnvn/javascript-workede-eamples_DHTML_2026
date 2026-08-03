@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+        <link rel="stylesheet" href="style.css">
+      
+       <!-- <style>
+    
+        .enabled {
+            background-color: green;
+            color: white;
+        }
+    </style>  -->
+</head>
+<body>
+    <h1 id="myh1">heading 1</h1>
+    <button id="mybutton">Click here</button>
+
+    <script>
+
+        const myh1=document.getElementById("myh1")
+        myh1.classList.add("myh1")
+        window.addEventListener("load", function () 
+        {
+            const mybutton = document.getElementById("mybutton");
+          //  mybutton.classList.add("enabled");
+            mybutton.classList.add("hover");
+        });
+    const button=document.getElementById('mybutton')
+
+    button.classList.add("enabled")
+    button.addEventListener("click",event=>
+    {
+        
+      event.target.classList.replace("enabled","disabled")
+    })
+
+   button.addEventListener("mouseover",event=>{
+        event.target.classList.remove("out")
+        event.target.classList.add("enabled")
+    })
+    
+    button.addEventListener("mouseout",event=>
+    {
+     event.target.classList.remove("enabled");
+        event.target.classList.add("out")
+    }) 
+
+
+    
+   myh1.addEventListener("mouseover",event=>{
+        event.target.classList.remove("out")
+        event.target.classList.add("enabled")
+    })
+    
+    myh1.addEventListener("mouseout",event=>
+    {
+     event.target.classList.remove("enabled");
+     event.target.classList.add("out")
+    }) 
+
+
+
+    
+
+
+
+
+    </script>
+</body>
+</html>
+
+

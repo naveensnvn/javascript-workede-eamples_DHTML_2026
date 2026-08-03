@@ -1,0 +1,19 @@
+<html>
+<head>
+<script type="text/javascript">
+function cursor(event)
+{
+document.getElementById('img1').style.visibility="visible";
+document.getElementById('img1').style.position="absolute";
+document.getElementById('img1').style.left=event.clientX+10;
+document.getElementById('img1').style.top=event.clientY;
+}
+</script>
+</head>
+
+<body onmousemove="cursor(event)">
+<h1>Move the cursor over this page</h1>
+<!-- img id="trail" style="visibility:hidden" src="w3schools.gif" width="100" height="30"> -->
+<img id="img1" style="visibility:hidden" src="GoldenEye.jpg" width="150" height="150">
+</body>
+</html>

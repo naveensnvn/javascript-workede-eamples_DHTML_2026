@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>
+        HTML DOM onkeyup Event
+    </title>
+</head>
+
+<body>
+    <h1 style="color:green">
+        GeekforGeeks
+    </h1>
+    <p>
+        Press any key inside the input field
+    </p>
+    <input type="text" id="inputField" 
+           style="background-color:green">
+  
+    <script>
+        document.getElementById(
+            "inputField").addEventListener(
+                "keyup", GFGFun);
+        function GFGFun() {
+            document.getElementById(
+                "inputField").style.backgroundColor =
+                "yellow";
+        }
+    </script>
+</body>
+
+</html>

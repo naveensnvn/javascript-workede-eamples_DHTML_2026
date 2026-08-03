@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .child
+    {
+        background-color: yellow;
+        border: 4px solid black;
+        padding:14px;
+        margin:14px;
+        cursor:pointer;
+    }
+    .childcontainer
+    {
+          background-color: orange;
+             border: 4px solid purple;
+        padding:14px;
+        margin:14px;
+        cursor:pointer;
+    }
+     .container
+    {
+          background-color: green;
+           background-color: yellow;
+             border: 4px solid pink;
+        padding:14px;
+        margin:14px;
+    }
+
+</style>
+<body>
+    <div class="container"> container <br/>
+        <section  class="childcontainer">childcontainer
+         <div class="child">
+            i am child
+         </div>
+        </section>
+    </div>
+    <p  id="result"></p>
+</body>
+<script>
+    result=document.getElementById('result')
+document.querySelector(".child").addEventListener("click",(e)=>
+{
+   //e.stopPropagation();
+    result.textContent="child clicked"
+})
+document.querySelector(".childcontainer").addEventListener("click",()=>
+{
+     e.stopPropagation();
+    result.textContent="childcontainer clicked"
+})
+
+document.querySelector(".container").addEventListener("click",()=>
+{
+     e.stopPropagation();
+    result.textContent="container clicked"
+})
+
+
+
+</script>
+
+</html>

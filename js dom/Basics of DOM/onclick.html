@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<welocme>, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="id1" >welcome</h1>
+    <label for="label1" id="lbl1">Enter Name
+    </label>
+    <input type="text" id="txt1" name="txt1">
+    <button type="submit" id="btn1">Submit</button>
+    <script>
+        let user;
+        document.getElementById('btn1').onclick=function()
+        {
+            user=document.getElementById('txt1').value;
+        document.getElementById('id1').textContent = `hello ${user}`;
+
+        }
+    </script>
+</body>
+</html>

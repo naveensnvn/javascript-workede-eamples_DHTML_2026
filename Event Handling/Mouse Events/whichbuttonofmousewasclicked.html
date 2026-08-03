@@ -1,0 +1,25 @@
+<html>
+<head>
+<script type="text/javascript">
+// 1--left part of button was clicked
+// 2---left part of button was clicked
+function whichButton(event)
+{
+if (event.button==2)
+{
+alert("You clicked the right mouse button!")
+}
+else
+{
+//alert(event.button);
+alert("You clicked the left mouse button!")
+}
+}
+</script>
+</head>
+
+<body onmousedown="whichButton(event)">
+<p>Click in the document. An alert box will alert which mouse button you clicked.</p>
+</body>
+
+</html>

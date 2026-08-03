@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>JavaScript HTML DOM</h2>
+
+<div id="main">
+<p>Finding HTML Elements by Tag Name</p>
+<p>This example demonstrates the <b>getElementsByTagName</b> method.</p>
+</div>
+    <ul>
+        <li>Item 1</li>
+        <li>Item 2</li>
+        <li>Item 3</li>
+    </ul>
+
+
+<p id="demo"></p>
+<p id="result">result</p>
+<button onclick="func()" id="btnsubmit">click here</button>
+<script>
+function func()
+{
+const main=document.getElementById("main")
+const para=main.getElementsByTagName('p')
+
+document.getElementById("demo").innerHTML="append para"+para[1].innerHTML
+
+      // Select all <li> elements
+        const listItems = document.getElementsByTagName("li");
+
+        for (let i = 0; i < listItems.length; i++) {
+
+            document.getElementById("result").textContent+=listItems[i].textContent;
+
+        }
+}
+</script>
+
+</body>
+</html>

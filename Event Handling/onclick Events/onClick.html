@@ -1,0 +1,23 @@
+<html>
+<head>
+<script type="text/javascript">
+function changeAction()
+{
+var x=document.getElementById("myForm")
+alert("Original action: " + x.action)
+x.action="onmousedownwhichelement.html"
+alert("New action: " + x.action)
+x.submit()
+}
+</script>
+</head>
+<body>
+
+<form id="myForm" action="js_examples.asp">
+Name: <input type="text" value="Mickey Mouse" />
+<input type="button" onclick="changeAction()"
+value="Change action attribute and submit form" />
+</form>
+
+</body>
+</html>

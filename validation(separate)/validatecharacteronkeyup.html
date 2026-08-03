@@ -1,0 +1,26 @@
+	<html>
+    <head>
+    <script type="text/javascript">
+// If the element's string matches the regular expression it is all letters
+
+
+function f()
+{
+var el=document.getElementById('bang');
+var re=/^[A-z]+$/; 
+if(!re.test(el.value) ) 
+{ 
+alert("please enter char only");  
+}
+}
+
+
+
+</script>
+</head>
+<body>
+<form>
+<input type="text" id="bang" onkeyup="f()">
+</form>
+</body>
+	</html>

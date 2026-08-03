@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+.myC { 
+    font-family: Verdana, Arial, sans-serif; 
+    font-weight: bold; 
+    font-size: 16px; 
+}
+</style>
+</head>
+
+<body>
+
+<p id="myP" style="text-decoration: underline; cursor: pointer;" onclick="function1()">
+    Render this text using the myC class
+</p>
+
+<script>
+function function1() {
+    document.getElementById("myP").className = "myC";
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,22 @@
+<html>
+<head>
+<script type="text/javascript">
+function confirmInput()
+{
+//fname=document.forms[0].fname.value;
+fname=document.forms[0].fname.value;
+alert("Hello " + fname + "! You will now be redirected to positionrelative page");
+}
+</script>
+</head>
+
+<body>
+<form onsubmit="confirmInput" action="positionrelative.html">
+Enter your name: 
+<input id="fname" type="text" size="20">
+<input id="lname" type="text" size="20">
+<input type="submit">
+</form>
+</body>
+
+</html>

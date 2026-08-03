@@ -1,0 +1,37 @@
+<script Language="JavaScript">
+
+function Form1_Validator(theForm)
+{
+// check if no drop down has been selected
+if (theForm.sex.selectedIndex < 0)
+{
+alert("Please select one of the \"Gender\" options.");
+theForm.sex.focus();
+return (false);
+}
+
+// check if the first drop down is selected, if so, invalid selection
+if (theForm.sex.selectedIndex == 0)
+{
+alert("The first \"Gender\" option is not a valid selection.");
+theForm.sex.focus();
+return (false);
+}
+}
+</script>
+
+<form  method="POST" onsubmit="return Form1_Validator(this)" name="Form1">
+<input type="submit" name="Submit" value="Submit"><p>
+
+Gender:
+	<select name="sex" size="1">
+<option>Select a Gender</option>
+<option value="M">Male</option>
+<option value="F">Female</option>
+</select><br>
+2 checks: Check that at least one drop down has been selected.
+The first drop down is an invalid selection.<p>
+
+<input type="submit" name="Submit" value="Submit">
+<input type="reset" name="Reset" value="Reset"><p>
+</form>

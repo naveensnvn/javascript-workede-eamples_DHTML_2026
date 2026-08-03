@@ -1,0 +1,24 @@
+	<html>
+    <head>
+    <script type="text/javascript">
+function validateForm() 
+{
+var x = document.forms["myForm"]["Alphabet"].value;
+alert(x.length)
+y = x.replace(/\s{2,}/g," ");
+// replace multiple spaces with one space
+alert("replace multiple spaces with one space");
+alert(y.length)
+alert(y);
+}
+
+</script>
+</head>
+<body>
+<form id="myForm">
+replace multiple spaces with one space
+ <input type='text' id='Alphabet'/>
+<INPUT value="Submit" type="submit" onClick="return validateForm()" > 
+</form>
+</body>
+	</html>

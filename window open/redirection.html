@@ -1,0 +1,23 @@
+<html>
+<head>
+<script type="text/javascript">
+function ConfirmInput()
+{
+
+fname=document.forms[0].fname.value;
+alert("Hello " + fname + "! You will now be redirected to www.w3Schools.com");
+}
+
+/* var fname=document.forms[].fname.value;
+alert("hello"+fname+"You will now be redirected to cutomexception.html"); */
+</script>
+</head>
+
+<body>
+<form onsubmit="ConfirmInput()" action="windowopen.html"/>
+Enter Your Name <input id="fname" type="text" size="20"/>
+<input type="submit">
+</form>
+</body>
+
+</html>

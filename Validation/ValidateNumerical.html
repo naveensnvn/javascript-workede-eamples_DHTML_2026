@@ -1,0 +1,25 @@
+<html>
+  <head>
+    <title>Whether a string contains only numerical data</title>
+    <script type="text/javascript">
+        var numericalString = "3.14159265";
+		 var characterString = "3 point 1";
+		var numericalString2 = "-3.14159265";
+	    var numericalString3 = "+3.14159265";
+		var numericalString4 = "3.14";
+      
+        //var pattern = /^-?\d+(\.\d+)?$/;
+		var pattern=/^-?\d+(\.\d+)?$/;
+        
+        var a = pattern.test(numericalString);
+        var b = pattern.test(characterString);
+		var c = pattern.test(numericalString2);
+		var d = pattern.test(numericalString3);
+		var e= pattern.test(numericalString4);
+        
+        document.write(a + "<BR>" + b+"<BR>"+c+"<BR>"+d+"<BR>"+e);    
+    </script>
+  </head>
+  <body>
+  </body>
+</html> 

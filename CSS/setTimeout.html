@@ -1,0 +1,49 @@
+<html>
+<head>
+
+<script type="text/javascript">
+/* message="The best way to learn, is to study examples. -www.W3Schools.com";
+pos=0;
+maxlength=message.length+1;
+
+function writemsg()
+{
+if (pos<maxlength)
+	{
+	txt=message.substring(pos,0);
+	document.forms[0].msgfield.value=txt;
+	pos++;
+	timer=setTimeout("writemsg()",50);
+	}
+} */
+message="The best way to  learn java script ,is to study examples from sample web sites";
+pos=0;
+maxlength=message.length+1;
+function writemsg()
+{
+if(pos<maxlength)
+{
+txt=message.substring(pos,0);
+document.forms[0].msgfield.value=txt;
+pos++;
+timer=setTimeout("writemsg()",50);
+}
+
+}
+
+function stoptimer()
+{
+clearTimeout(timer);
+}
+</script>
+</head>
+
+<!-- <body onload="writemsg()" onunload="stoptimer()"> -->
+<body  bgcolor="black" onload="writemsg()" onunload="stoptimer()">
+<form>
+<input id="msgfield" fontcolor="blue" size="90">
+</form>
+</body>
+</html>
+
+

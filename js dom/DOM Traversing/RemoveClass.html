@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Exercise 4</title>
+</head>
+<body>
+
+ <div id="div1">
+    <span id="span1">this is first</span>
+     <span id="span2">this is second </span>
+ </div>
+    <button id="btn1" onclick="func()">Click here</button>
+
+    <script>
+        function func() 
+        {
+            alert("hi");
+            const body=document.body;
+            body.append("hello world","good bye")
+            const div=document.createElement("div");
+            div.innerText="this div created dynamicaally";
+            div.textContent+="this is second statement"
+            body.appendChild(div)
+            const txt=document.createElement('textbox')
+            txt.innerText="hello world2";
+            div.append(txt)
+         const    span1=  document.querySelector('span1')
+          const  span2= document.querySelector('span2')
+          const  div1= document.querySelector('div1')
+            div1.remove(span2)
+           // div1.append(span1)
+
+
+          
+        }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,34 @@
+<script Language="JavaScript">
+<!--
+function Form1_Validator(theForm)
+{
+
+// require at least one radio button be selected
+var radioSelected = false;
+for (i = 0;  i < theForm.fruit.length;  i++)
+{
+if (theForm.fruit[i].checked)
+radioSelected = true;
+}
+if (!radioSelected)
+{
+alert("Please select one of the \"Fruit\" options.");
+return (false);
+}
+}
+//--></script>
+
+<form  method="POST" onsubmit="return Form1_Validator(this)" name="Form1">
+<input type="submit" name="Submit" value="Submit"><p>
+
+Fruit<br>
+	<input type="radio" name="fruit" value="A"> A. Apples<br>
+	<input type="radio" name="fruit" value="B"> B. Oranges<br>
+	<input type="radio" name="fruit" value="C"> C. Pears<br>
+<input type="radio" name="fruit" value="D"> D. Lemons<br>
+1 check: At least one radio button must be selected.<p>
+<br>
+
+<input type="submit" name="Submit" value="Submit">
+<input type="reset" name="Reset" value="Reset"><p>
+</form>

@@ -1,0 +1,29 @@
+<head>
+<title>Integer Validation</title>
+<script language="JavaScript">
+function checkkey(obj)
+{
+ var re = /^[a-zA-Z_0-9]+$/;
+//alert(re.test(obj.value));
+if (! re.test(obj.value))
+{ 
+alert("Please enter alphanumeric only");
+}
+}
+</script>
+
+
+
+// -->
+</script>
+
+</head>
+   
+<body>
+<h1>onKeyPress </h1>
+<form name="InputForm">
+<P><input type="text" name="username" onkeypress="checkkey(InputForm.username)">   
+<!-- onKeyPress="checkkey(InputForm.username)"> -->
+</form>
+</body>
+</html>

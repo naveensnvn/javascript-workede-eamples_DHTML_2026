@@ -1,0 +1,35 @@
+	<html>
+    <head>
+    <script type="text/javascript">
+function lengthRestriction(elem, min, max)
+{
+	var min = 6;
+	var max = 8;
+	var el=document.getElementById('restrict');
+	
+	if(el.length >= min && el.length <= max)
+	{
+		return true;
+	}
+	else
+	{
+		alert("Please enter  text between " +min+ " and " +max+ " characters");
+		el.focus();
+		return false;
+	}
+}
+</script>
+
+
+
+
+</script>
+</head>
+<body>
+<form>
+Username(6-8 characters): <input type='text' id='restrict'/>
+<input type='button'  onclick="lengthRestriction()"  value='Check Field' />
+
+</form>
+</body>
+	</html>

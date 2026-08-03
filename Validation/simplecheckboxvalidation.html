@@ -1,0 +1,62 @@
+<html>
+<head>
+<script language="javascript">
+function validate()
+{
+var chks = document.getElementsByName('colors');
+var hasChecked = false;
+for (var i = 0; i < chks.length; i++)
+{
+if (chks[i].checked)
+{
+hasChecked = true;
+break;
+}
+}
+if (hasChecked == false)
+{
+alert("Please select at least one.");
+return false;
+}
+return true;
+}
+function checkall()
+{
+document.getElementById("blue").checked=true;
+document.getElementById("red").checked=true;
+document.getElementById("green").checked=true;
+document.getElementById("yellow").checked=true;
+document.getElementById("voilet").checked=true;
+document.getElementById("grey").checked=true;
+
+}
+
+function clearall()
+{
+
+document.getElementById("blue").checked=false;
+document.getElementById("red").checked=false;
+document.getElementById("green").checked=false;
+document.getElementById("yellow").checked=false;
+document.getElementById("voilet").checked=false;
+document.getElementById("grey").checked=false;
+}
+</script>
+</head>
+<body>
+<form name="form1" onSubmit="return validate()">
+Your colors are <br>
+<input type="checkbox" name="colors" value="blue" id="blue">Blue <br> 
+<input type="checkbox" name="colors" value="red" id="red">red <br>
+<input type="checkbox" name="colors" value="green" id="green">green <br>
+<input type="checkbox" name="colors" value="yellow" id="yellow">yellow <br>
+<input type="checkbox" name="colors" value="voilet" id="voilet">voilet <br>
+<input type="checkbox" name="colors" value="grey" id="grey">grey <br> 
+<br>
+<input type="submit" value="submit" name="submit"/><BR/>
+<input type="button" value="CHECK ALL" name="submit" onclick="checkall()"/><BR/>
+<input type="button" value="CLEAR ALL" name="submit" onclick="clearall()"/>
+
+</form>
+</body>
+</html>

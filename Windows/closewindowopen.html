@@ -1,0 +1,40 @@
+<html>
+<head>
+<script language="JavaScript">
+function CloseWindow()
+{
+window.close();
+}
+/* function CloseWindow()
+{
+  window.close();
+} */
+/*function CloseAndNewPage()
+{
+window.close();
+opener.location.href="winclose.html";
+
+} */
+function CloseAndNewPage() 
+{
+  window.close();
+window.location.href="openwindow.html";
+// ocation.href = "openwindow.html";
+} 
+
+
+
+
+</script>
+</head>
+<body>
+<a href="javascript:CloseWindow()">Close this window</a><br/>
+
+<!-- <a href="javascript:CloseWindow()">Close This Window</a><br> -->
+
+<br>
+<!-- a href="javascript:CloseAndNewPage()">Close This Window And Open This Document in Original Window</a> -->
+<a href="javascript:CloseAndNewPage()"> Close This Window And Open This Document in Original Window</a>
+
+</body>
+</html>

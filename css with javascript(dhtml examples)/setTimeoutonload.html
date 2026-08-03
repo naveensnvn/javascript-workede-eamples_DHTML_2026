@@ -1,0 +1,29 @@
+<html>
+<head>
+
+<script type="text/javascript">
+txtsize=0;
+maxsize=100;
+
+function writemsg()
+{
+if (txtsize<maxsize)
+	{
+	document.getElementById('msg').style.fontSize=txtsize;
+//	document.getElementById('msg').style.fontColor="blue";
+	txtsize++;
+	timer=setTimeout("writemsg()",10);
+	}
+}
+
+function stoptimer()
+{
+clearTimeout(timer);
+}
+</script>
+</head>
+<body onload="writemsg()" onunload="stoptimer()">
+<p id="msg">Naveen Shivakumar</p>
+</body>
+</html>
+

@@ -1,0 +1,47 @@
+<html>
+<head></head>
+<body>
+    <h1 style="color:blue;">
+        Check if a Radio Button is Selected
+    </h1>
+
+    <h3>
+        Click the button to check if any radio button is selected.
+    </h3>
+
+    <form>
+        <input type="radio" name="language" id="Python" value="Python"> Python<br>
+        <input type="radio" name="language" id="Java" value="Java"> Java<br>
+        <input type="radio" name="language" id="C++" value="C++"> C++<br><br>
+
+        <button type="button" onclick="checkSelection()">Check Selection</button>
+    </form>
+
+    <br>
+
+    <div id="result" style="color:green; font-size:18px; font-weight:bold;">
+    </div>
+
+    <script>
+        function checkSelection() {
+            if (document.getElementById('Python').checked) {
+                document.getElementById("result").innerHTML =
+                    "Python radio button is selected.";
+            }
+            else if (document.getElementById('Java').checked) {
+                document.getElementById("result").innerHTML =
+                    "Java radio button is selected.";
+            }
+            else if (document.getElementById('C++').checked) {
+                document.getElementById("result").innerHTML =
+                    "C++ radio button is selected.";
+            }
+            else {
+                document.getElementById("result").innerHTML =
+                    "No radio button is selected.";
+            }
+        }
+    </script>
+</body>
+
+</html>

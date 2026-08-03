@@ -1,0 +1,28 @@
+<HTML>
+<HEAD>
+<TITLE></TITLE>
+<SCRIPT LANGUAGE="JavaScript" TYPE="text/javascript">
+
+function validateEmail(input) 
+{
+// does not take dot like naveen.s@gmail.com
+    var emailPattern = /^\w+@\w+(\.\w{3})$/
+    if (emailPattern.test(input)) 
+	{
+        alert("valid entry");
+    }
+    else {
+        alert("invalid entry");
+    }
+}
+
+</SCRIPT>
+</HEAD>
+<BODY>
+<FORM>
+Please enter an e-mail address and click somewhere else on the page:
+<INPUT TYPE="text" SIZE="25" onBlur="validateEmail(this.value);">
+</FORM>
+</BODY>
+</HTML>
+

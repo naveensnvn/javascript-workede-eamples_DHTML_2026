@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<form>
+    <input type="text" name="enter" size="50">
+    <button type="button" onclick="function1(this.form)">Replace first item</button>
+    <button type="button" onclick="function2(this.form)">Replace last item</button>
+
+    <ul id="myList">
+        <li>First List Item</li>
+        <li>Second List Item</li>
+    </ul>
+</form>
+
+<script>
+function newElem(myT) {
+    var newI = document.createElement("li");
+    newI.textContent = myT;
+    return newI;
+}
+
+function function1(form) 
+{
+    var newI = newElem(form.enter.value);
+    var firstLi = document.getElementById("myList").firstElementChild;
+    document.getElementById("myList").replaceChild(newI, firstLi);
+}
+
+function function2(form) 
+{
+    var newI = newElem(form.enter.value);
+    var lastLi = document.getElementById("myList").lastElementChild;
+    document.getElementById("myList").replaceChild(newI, lastLi);
+}
+</script>
+
+</body>
+</html>

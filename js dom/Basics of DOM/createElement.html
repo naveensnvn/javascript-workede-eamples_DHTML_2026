@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+   
+</head>
+
+<body>
+    <button onclick="createparagraph()">CreateParagraph</button>
+</body>
+ <script>
+        function createparagraph()
+         {
+           let x=document.createElement("p")
+           let t=document.createTextNode("paragraph is created")
+           x.append(t)
+           document.body.appendChild(x)
+            document.body.prepend(x)
+    
+        }
+    </script>
+
+</html>

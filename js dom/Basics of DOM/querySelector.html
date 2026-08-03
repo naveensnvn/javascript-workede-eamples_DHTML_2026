@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<body style="text-align: center">
+    <p class="demo">This is paragraph 1.</p>
+    <p class="demo">This is paragraph 2.</p>
+
+    <button onclick="myfunction()">Try it</button>
+    <script>
+    function myfunction()
+    {
+      /* let p=document.querySelector("p")
+      p.style.color="red";
+      p.style.backgroundColor="blue" */
+
+const paras=document.querySelectorAll(".demo");
+paras[0].innerHTML="this is frist paragraph newly addded";
+paras[1].innerHTML="this is second paragraph newly addded"
+paras[0].color="blue";
+paras[0].style.backgroundColor="red"
+paras[1].color="yellow";
+paras[1].style.backgroundColor="orange"
+
+    }
+
+    </script>
+</body>
+</html>

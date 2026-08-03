@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Onclick</title>
+    <script>
+        function handleclick()
+         {
+            alert("clicked");
+            document.body.style.backgroundColor = "pink";
+            document.getElementById("txt1").value = "you have clicked on hyperlink";
+            return false; // prevents navigation
+        }
+    </script>
+</head>
+<body>
+    <input type="text" id="txt1" name="txt1"
+           value="enter some text" />
+
+    <p>
+        <a href="#" onclick="return handleclick();">
+            Click Here
+        </a>
+    </p>
+</body>
+</html>

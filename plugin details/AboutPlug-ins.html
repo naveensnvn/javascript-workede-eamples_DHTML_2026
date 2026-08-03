@@ -1,0 +1,69 @@
+<html>
+<head>
+<script language="JavaScript">
+numPlugins = navigator.plugins.length;
+
+if (numPlugins > 0)
+  document.writeln("Installed plug-ins");
+else
+ document.writeln("No plug-ins are installed.");
+
+for (i = 0; i < numPlugins; i++) 
+{
+plugin=navigator.plugins[i];
+// plugin = navigator.plugins[i];
+ document.write("<br/>");
+  document.write("<br/>");
+   document.write("--- start of plugin----"+"<br/>");
+ document.write(" plugin.name"+plugin.name);
+ document.write("<br/>");
+   document.write("<br/>");
+ document.write("plugin.filename"+ plugin.filename);
+ document.write("<br/>");
+   document.write("<br/>");
+ document.write("plugin.description"+plugin.description);
+   document.write("<br/>");   
+   document.write("---- end  of plugin---"+"<br/>");
+
+ numTypes = plugin.length;
+ for (j = 0; j < numTypes; j++)
+ {
+  mimetype = plugin[j];
+ 
+  if (mimetype)
+  {
+   enabled = "No";
+   enabledPlugin = mimetype.enabledPlugin;
+   
+   if (enabledPlugin && (enabledPlugin.name == plugin.name))
+    enabled = "Yes";
+ document.write("<br/>"+"---------start of mimetype---"+"<br/>");
+ 	//   document.write("<br/>"+"start of mimetype");
+   document.write("mimetype.type "+mimetype.type);
+   document.write("<br/>");
+      document.write("<br/>");
+   document.write("mimetype.description "+mimetype.description);
+      document.write("<br/>");
+	     document.write("<br/>");
+;
+   document.write("mimetype.suffixes"+mimetype.suffixes);
+      document.write("<br/>");
+	     document.write("<br/>");
+		 
+ 
+   document.writeln(enabled);
+      document.write("<br/>");
+	   document.write("-----end of mimetype-----"+"<br/>");
+ 
+  }
+ }
+}
+
+
+
+
+</script>
+</head>
+<body>
+</body>
+</html>

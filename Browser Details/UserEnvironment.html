@@ -1,0 +1,63 @@
+<html>
+<body>
+<script type="text/javascript">
+//Operating System
+var IS_WIN = (navigator.userAgent.indexOf("Win") >= 0);
+var IS_MAC = (navigator.userAgent.indexOf("Mac") >= 0);
+var IS_UNIX = (navigator.userAgent.indexOf("X11") >= 0);
+
+//Browser Info
+var IS_IE = (navigator.appName == "Microsoft Internet Explorer");
+var IS_FF = (navigator.userAgent.indexOf("Firefox") >= 0);
+var IS_NS = (navigator.vendor != "undefined" && 
+     navigator.vendor == "Netscape");
+var IS_MOZ = (navigator.userAgent.indexOf("Mozilla/5") >= 0);
+var IS_NEW = ((IS_MOZ && parseInt(navigator.appVersion) >= 5) ||
+       (IS_IE && parseInt(navigator.appVersion) >= 4));
+
+//Object Support
+var SUPPORTS_IMAGES = (typeof document.images != "undefined");
+
+//Cookies
+var COOKIES_ON = navigator.cookieEnabled;
+
+
+document.write("Operating System Info:");
+document.write("IS_WINDOWS: "+IS_WIN);
+document.write("<br/>");
+
+document.write("IS_MACHINTOSH:? "+IS_MAC);
+document.write("<br/>");
+
+document.write("IS_UNIX: "+IS_UNIX);
+document.write("<br/>");
+
+
+
+
+
+document.write("Browser Info:");
+document.write("IS_InternetExplorer?: "+IS_IE);
+
+
+document.write("<br/>");
+document.write("IS_FireFox: "+IS_FF);
+document.write("<br/>");
+document.write("IS_NetScape: "+IS_NS);
+document.write("<br/>");
+document.write("IS_MOZilla: "+IS_MOZ);
+document.write("<br/>");
+document.write("IS_NEW: "+IS_NEW);
+document.write("<br/>");
+
+
+document.write("Object Support Info ");
+document.write("SUPPORTS_IMAGES?: "+SUPPORTS_IMAGES);
+document.write("<br/>");
+
+document.write("Cookies ");
+document.write("cookie enabled?: "+COOKIES_ON);
+
+</script>
+</body>
+</html>

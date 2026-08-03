@@ -1,0 +1,24 @@
+<html>
+<head>
+<title>Simple Image Rollover Function</title>
+<script type="text/javascript">
+function imageRollover(img, imgSrc)
+{
+ img.src = imgSrc;
+}
+</script>
+</head>
+<body>
+<div style="text-align:center;">
+
+<h1>Simple Image Rollover Function</h1>
+<img name="Banner" src="Images/pencil.jpg" width="350" height="350" border="0" onmouseover="imageRollover(this, 'Images/printer.jpg');"
+ onmouseout="imageRollover(this, 'Images/projector.jpg');">
+
+ 
+ <img name="Bruce" src="Images/projector.jpg" border="0" width="350" height="350" onmouseover="imageRollover(this, 'Images/pencil.jpg');"
+ onmouseout="imageRollover(this, 'Images/table.png');">
+<p>Who are you calling simple?</p>
+</div>
+</body>
+</html>

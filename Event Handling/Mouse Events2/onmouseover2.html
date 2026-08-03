@@ -1,0 +1,39 @@
+<html>
+<head>
+<title>Dimensions</title>
+<style type="text/css">
+#divBlock {
+ height:100px;
+ width:100px;
+ background-color:red;
+}
+</style>
+<script type="text/javascript">
+function init(){
+ document.getElementById("divBlock").style.width = "100px";
+ document.getElementById("divBlock").style.height = "100px";
+}
+
+function grow(elem){
+ var objElem = elem;
+ var curWidth = parseInt(objElem.style.width);
+ var curHeight = parseInt(objElem.style.height);
+ objElem.style.width = (curWidth * 1.5) + 'px';
+ objElem.style.height = (curHeight * 1.5) + 'px';
+}
+
+function shrink(elem){
+ var objElem = elem;
+ var curWidth = parseInt(objElem.style.width);
+ var curHeight = parseInt(objElem.style.height);
+ objElem.style.width = (curWidth / 1.5) + 'px';
+ objElem.style.height = (curHeight / 1.5) + 'px';
+}
+</script>
+</head>
+<body onload="init();">
+<div id="divBlock" onmouseover="grow(this);" 
+  onmouseout="shrink(this);"></div>
+</body>
+</html>
+

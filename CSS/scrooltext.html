@@ -1,0 +1,86 @@
+<html>
+<head>
+<style>
+span
+{
+font:12px arial;
+background:#CCCCCC;
+position:absolute;
+width:100;
+height:500;
+top:100;
+clip:rect(0 100 100 0);
+}
+</style>
+<script type="text/javascript">
+var interval;
+startPosition=0;
+topPosition=100;
+endPosition=100;
+speed=50;
+
+function scrollit()
+{
+if (startPosition!=200)
+	{
+	startPosition=startPosition+1;
+	topPosition=topPosition-1;
+	document.getElementById('display').style.clip="rect(" + (startPosition + 1) + " 100 " + (startPosition + endPosition) + " 0)";
+	document.getElementById('display').style.top=topPosition;
+	interval=setTimeout("scrollit()",speed);
+	}
+else
+	{
+	startPosition=0;
+	topPosition=100;
+	endPosition=100;
+	interval=setTimeout("scrollit()",speed);
+	}
+}
+
+function stopinterval()
+{
+clearTimeout(interval);
+}
+</script>
+</head>
+
+<body onload="scrollit()" onunload="stopinterval()">
+<span id="display"><br /><br /><br /><br /><br /><br /><br />
+Hello Developers, this script makes a scrolling text. <br />Visit sample websites
+</span>
+</body>
+</html>
+<html>
+<head>
+<script type="text/javascript">
+function blinking_header()
+{
+if (!document.getElementById('blink').style.color)
+	{
+	document.getElementById('blink').style.color="red";
+	}
+if (document.getElementById('blink').style.color=="red")
+	{
+	document.getElementById('blink').style.color="black";
+	}
+else
+	{
+	document.getElementById('blink').style.color="red";
+	}
+timer=setTimeout("blinking_header()",100);
+}
+
+function stoptimer()
+{
+clearTimeout(timer);
+}
+</script>
+</head>
+
+<body onload="blinking_header()" onunload="stoptimer()">
+<h1 id="blink">Blinking header</h1> 
+</body>
+
+</html>
+

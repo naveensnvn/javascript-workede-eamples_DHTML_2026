@@ -1,0 +1,28 @@
+<HTML>
+<HEAD>
+<TITLE>Master of all Windows</TITLE>
+<SCRIPT LANGUAGE="JavaScript1.1">
+var myWind
+function doNew() 
+{
+// Contents of a Main Window Document That Generates a Second Window
+    if (!myWind || myWind.closed)
+     {
+        myWind = window.open("windowopen.html","subWindow", "HEIGHT=200,WIDTH=350,resizable")
+    } else 
+    {
+        // bring existing subwindow to the front
+        myWind.focus()
+    }
+}
+</SCRIPT>
+</HEAD>
+<BODY>
+<FORM NAME="input">
+<INPUT TYPE="button" NAME="storage" VALUE="Make a Window" onClick="doNew()">
+<HR>
+This field will be filled from an entry in another window:
+<INPUT TYPE="text" NAME="entry" SIZE=25>
+</FORM>
+</BODY>
+</HTML>

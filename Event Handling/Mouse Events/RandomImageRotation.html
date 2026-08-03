@@ -1,0 +1,42 @@
+<html> 
+<head> 
+<script language="JavaScript"> 
+<!-- 
+function InitializeImages() 
+{ 
+ //this.src = InitializeImages.arguments[0]; 
+ this.src=InitializeImages.arguments[0];
+ } 
+var ImageArray = new Object(); 
+ImageArray[0] = new InitializeImages("Images/bulb.jpg"); 
+ImageArray[1] = new InitializeImages("Images/projector.jpg"); 
+ImageArray[2] = new InitializeImages("Images/printer.jpg"); 
+ImageArray[3] = new InitializeImages("Images/chair.jpg");
+ImageArray.length=4;
+//--> 
+</script> 
+</head> 
+<body> 
+<img src="table.jpg" name="slide" width=250 height=250>
+<script> 
+<!-- 
+//variable that will increment through the images 
+var num=0 
+function RotateImages()
+{
+document.images.slide.src=ImageArray[num].src
+if (num<ImageArray.length-1) 
+{
+num++
+} 
+else 
+{
+num=1
+} 
+setTimeout("RotateImages()",2500) 
+} 
+RotateImages() 
+//--> 
+</script> 
+</body> 
+</html> 

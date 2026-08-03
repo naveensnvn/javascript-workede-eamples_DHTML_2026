@@ -1,0 +1,21 @@
+<html>
+<body>
+
+<script>
+function function1() {
+    var newElement = document.createElement('u');
+    newElement.innerHTML = 'Text';
+
+    var oldElement = document.getElementById('myBold');
+    oldElement.replaceWith(newElement);
+}
+</script>
+
+<button onclick="function1();">Replace text</button>
+
+<div id="myDiv" style="width:300px; height:200px; border:solid black 1px;">
+    Sample <b id="myBold">text</b>
+</div>
+
+</body>
+</html>

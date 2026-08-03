@@ -1,0 +1,22 @@
+<HTML>
+<HEAD><TITLE>Exception Test</TITLE>
+<SCRIPT LANGUAGE="JavaScript">
+
+     function displayWindowInfo() 
+	 {
+        var winInfo = ""
+        winInfo = "Number of frames: " + window.length + "\n";
+        winInfo += "<br/>Window object name: " + window.window + "\n";
+        winInfo += "<br/>Window parent name: " + window.parent + "\n";
+        winInfo += "<br/>URL: " + window.location + "\n";
+      //  alert(winInfo);
+		document.write(winInfo);
+      }
+
+
+</SCRIPT>
+</HEAD>
+<BODY>
+<INPUT  Type="button" Value="Display Window Information" OnClick="displayWindowInfo()"/>
+</BODY>
+</HTML>

@@ -1,0 +1,33 @@
+<html>
+<head>
+<script type="text/javascript">
+function changeAction()
+{
+/*var x=document.getElementById("myForm")
+alert("Original action: " + x.action)
+x.action="default.asp"
+alert("New action: " + x.action)
+x.submit()
+*/
+var x=document.getElementById("myForm");
+alert("Original Action: "+x.action);
+x.action="onloadmoveimage.html";
+x.submit(); 
+
+
+}
+</script>
+</head>
+<body>
+
+<form id="myForm" action="onloadmoveimage.html">
+Name: <input type="text" value="Mickey Mouse" />
+<input type="button" onclick="changeAction()"
+value="Change action attribute and submit form" /> 
+
+
+
+</form>
+
+</body>
+</html>

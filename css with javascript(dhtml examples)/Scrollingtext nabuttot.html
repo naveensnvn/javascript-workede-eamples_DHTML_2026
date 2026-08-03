@@ -1,0 +1,23 @@
+<HTML> 
+<body > 
+<form name="testform"> 
+<input type="button" name="messagebutton"  size=130 value="
+"> 
+</form> 
+<script language="Javascript"> 
+<!-- 
+var MessageText= "This is a test message for scrolling text on a button" 
+var MsgPosition=0; 
+var MsgSeperator = "..."; 
+function StartScrolling() { 
+document.testform.messagebutton.value=MessageText.substring(MsgPosition,MsgPosition+60)+
+MsgSeperator + MessageText.substring(0, MsgPosition); 
+MsgPosition++; 
+if(MsgPosition>MessageText.length) MsgPosition=0; 
+// repeat at entered speed 
+window.setTimeout("StartScrolling()",100); }
+StartScrolling();
+// -->
+</script> 
+</body> 
+</html>

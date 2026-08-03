@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+    
+<head> 
+    <title>
+        HTML DOM Select remove Method
+    </title> 
+</head>
+
+<body style="text-align:center;">
+
+    <h1 style="color:green;">
+       List
+    </h1> 
+    
+    <h2 style="font-family: Impact;">
+        Select remove Method
+    </h2><br>
+    
+    Select your preferred course from
+    the drop-down list:<br>
+    
+    <select id="myCourses" size="8">
+        <option value="C++">c++</option>
+        <option value="Placement">Placement</option>
+        <option value="Java">Java</option>
+        <option value="Python">Python</option>
+    </select>
+    
+    <p>
+        To remove a selected course from the dropdown 
+        list, double-click the "Remove" button.
+    </p>
+    
+    <button onclick="function1()">
+        Remove
+    </button>
+    
+    <!-- Script to use DOM Select remove Method -->
+    <script>
+        function function1()
+        {
+
+            var d = document.getElementById("myCourses");
+            d.remove(d.selectedIndex);
+
+
+        }
+    </script>
+</body>
+
+</html>

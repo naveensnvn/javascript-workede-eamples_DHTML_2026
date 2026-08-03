@@ -1,0 +1,51 @@
+<html>
+<body>
+<script type="text/javascript">
+if (window.XMLHttpRequest)
+  {
+  // code for IE7+, Firefox, Chrome, Opera, Safari
+  xmlhttp=new XMLHttpRequest();
+  }
+else
+  {
+  //code for IE6, IE5
+  xmlhttp=new ActiveXObject("Microsoft.XMLHTTP");
+  }
+xmlhttp.open("GET","books.xml",false);
+xmlhttp.send();
+xmlDoc=xmlhttp.responseXML; 
+
+txt=xmlDoc.getElementsByTagName("title")[0].childNodes[0].nodeValue;
+document.write(txt+"<br/>");
+txt2=xmlDoc.getElementsByTagName("author")[0].childNodes[0].nodeValue;
+document.write(txt2+"<br/>");
+txt3=xmlDoc.getElementsByTagName("year")[0].childNodes[0].nodeValue;
+document.write(txt3+"<br/>");
+txt4=xmlDoc.getElementsByTagName("price")[0].childNodes[0].nodeValue;
+document.write(txt4+"<br/>");
+document.write("--NEXT NODE----");
+document.write("<br/>");
+txt5=xmlDoc.getElementsByTagName("title")[1].childNodes[0].nodeValue;
+document.write(txt5+"<br/>");
+txt6=xmlDoc.getElementsByTagName("author")[1].childNodes[0].nodeValue;
+document.write(txt6+"<br/>");
+txt7=xmlDoc.getElementsByTagName("year")[1].childNodes[0].nodeValue;
+document.write(txt7+"<br/>");
+txt8=xmlDoc.getElementsByTagName("price")[1].childNodes[0].nodeValue;
+document.write(txt8+"<br/>");
+document.write("--NEXT NODE----");
+document.write("<br/>");
+txt9=xmlDoc.getElementsByTagName("title")[2].childNodes[0].nodeValue;
+document.write(txt9+"<br/>");
+txt10=xmlDoc.getElementsByTagName("author")[2].childNodes[0].nodeValue;
+document.write(txt10+"<br/>");
+txt11=xmlDoc.getElementsByTagName("year")[2].childNodes[0].nodeValue;
+document.write(txt11+"<br/>");
+txt12=xmlDoc.getElementsByTagName("price")[2].childNodes[0].nodeValue;
+document.write(txt12+"<br/>");
+
+
+
+</script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+	<html>
+    <head>
+    <script type="text/javascript">
+function validateForm() 
+{
+var x = document.forms["myForm"]["Alphabet"].value;
+alert(x.length);
+x = x.replace(/^\s+|\s+$/g,""); // strip all leading and trailing spaces
+alert(" after  strip all leading and trailing spaces");
+alert(x.length);
+alert(x);
+//y = x.replace(/\s{2,}/g," "); // replace multiple spaces with one space
+//alert(y);
+}
+
+</script>
+</head>
+<body>
+<form id="myForm">
+ strip all leading and trailing spaces
+ <input type='text' id='Alphabet'/>
+<INPUT value="Submit" type="submit" onClick="return validateForm()" > 
+</form>
+</body>
+	</html>

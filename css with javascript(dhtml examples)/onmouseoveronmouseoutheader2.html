@@ -1,0 +1,42 @@
+<html>
+<head>
+
+<script type="text/javascript">
+/*function moveleft()
+{
+document.getElementById('header').style.position="absolute";
+document.getElementById('header').style.left="0";
+}
+
+function moveback()
+{
+document.getElementById('header').style.position="relative";
+} */
+var i=0;
+function moveleft()
+{
+document.getElementById('header').style.position="relative";
+document.getElementById('header').style.left=i;
+//i++;
+i=i+250;
+}
+function moveright()
+{
+//document.getElementById('header').style.position="relative";
+document.getElementById('header').style.position="relative";
+document.getElementById('header').style.left=i;
+//i--;
+i=i-250;
+} 
+
+</script>
+</head>
+<body>
+
+ <h1 id="header" 
+onmouseover="moveleft()"
+onmouseout="moveright()">
+Mouse over this text</h1> 
+
+</body>
+</html>

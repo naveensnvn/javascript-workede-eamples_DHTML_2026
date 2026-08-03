@@ -1,0 +1,31 @@
+<html>
+<head>
+<script type="text/javascript">
+/*function changeLink()
+{
+document.getElementById('myAnchor').innerHTML="Visit W3Schools"
+document.getElementById('myAnchor').href="http://www.w3schools.com"
+document.getElementById('myAnchor').target="_blank"
+} */
+function changeLink()
+{
+document.getElementById('myAnchor').innerHTML="Please Visit this Page";
+document.getElementById('myAnchor').href="onmouseovercursorimage.html";
+document.getElementById('myAnchor').target="_blank";
+
+
+}
+</script>
+</head>
+
+<body>
+<!-- <a id="myAnchor" href="onmouseovercursorimage.html">Visit Microsoft</a> -->
+<a id="MyAnchor" href="onmouseovercursorimage.html"> Visit This Page</a>
+<input type="button" onclick="changeLink()" value="Change Link">
+<!-- <input type="button" onclick="changeLink()" value="Change link"> -->
+<p>In this example we change the text and the URL of a hyperlink. We also change the target attribute.
+The target attribute is by default set to "_self", which means that the link will open in the same window.
+By setting the target attribute to "_blank", the link will open in a new window.</p>
+</body>
+
+</html>

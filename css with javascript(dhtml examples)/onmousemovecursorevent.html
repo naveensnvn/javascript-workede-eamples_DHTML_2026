@@ -1,0 +1,26 @@
+<html>
+<head>
+<script type="text/javascript">
+function cursor(event)
+{
+/*document.getElementById('trail').style.visibility="visible";
+document.getElementById('trail').style.position="absolute";
+document.getElementById('trail').style.left=event.clientX+10;
+document.getElementById('trail').style.top=event.clientY; */
+document.getElementById('trail').style.visibility="visible";
+document.getElementById('trail').style.position="absolute";
+document.getElementById('trail').style.top=event.clientX+10;
+document.getElementById('trail').style.top=event.clientY;
+
+}
+</script>
+</head>
+
+<body onmousemove="cursor(event)">
+<h1>Move the cursor over this page</h1>
+<!-- <span id="trail" style="visibility:hidden">Cursor Text</span> -->
+<span id="trail" style="visibility:hidden">Cursor Text</span>
+</body>
+
+</html>
+

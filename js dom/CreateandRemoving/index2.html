@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <ol  id="fruits">
+        <li id="apple">apple</li>
+         <li id="oranges">oranges</li>
+          <li id="grapes">grapes</li>
+          <button onclick="func()" id="btnsubmit1">click here</button> 
+        <button onclick="func2()" id="btnsubmit2">insert middle</button> 
+         <button onclick="func3()" id="btnsubmit3">insert before</button> 
+
+    </ol>
+
+
+       <ol  id="fruits2">
+        <li>kiwi</li>
+         <li >sapota</li>
+          <li>mango</li>
+        <button onclick="func4()" id="btnsubmit4">click here</button>
+        <button onclick="remove2()" id="btnsubmit4">click here</button>  
+    
+
+    </ol>
+</body>
+<script>
+    function func()
+    {
+        const element=document.createElement("li")
+        element.textContent="bannas";
+        element.id="bannana"
+        element.style.fontWeight="bold"
+        element.style.backgroundColor="violet"
+        element.style.color="red"
+        document.body.append(element)
+        document.body.prepend(element)
+       // document.getElementById('fruits').append(element)
+        document.getElementById('fruits').prepend(element)
+        
+    }
+        function func2()
+        {
+        const element=document.createElement("li")
+        element.textContent="pappaya";
+        element.id="bannana"
+        element.style.fontWeight="bold"
+        document.getElementById('oranges').append(element)
+        }
+        function func3()
+        {
+             const element=document.createElement("li")
+        element.textContent="guava";
+        element.id="guava";
+       // grapes=document.getElementById('grapes');
+     //   document.getElementById('fruits').insertBefore(element,grapes)
+
+         oranges=document.getElementById('oranges');
+        document.getElementById('fruits').insertBefore(element,oranges)
+    
+
+
+
+        }
+
+        function func4()
+        {
+            const element=document.createElement("li")
+        element.textContent="jackfruits";
+        element.id="bannana"
+        element.style.fontWeight="bold"
+        element.style.backgroundColor="violet"
+            const listitems=document.querySelectorAll("#fruits2 li")
+            document.getElementById('fruits2').insertBefore(element,listitems[2])
+        }
+        function remove2()
+        {
+        const element=document.createElement("li")
+        element.textContent="strawberry";
+        element.id="strawberry"
+        element.style.fontWeight="bold"
+        document.getElementById('fruits2').append(element)
+             document.getElementById('fruits2').removeChild(element)
+        }
+</script>
+</html>

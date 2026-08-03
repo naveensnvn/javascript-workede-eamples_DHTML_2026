@@ -1,0 +1,23 @@
+<html> 
+
+<head> 
+<title>Extract pathname</title> 
+<script type="text/javascript"> 
+function getDirPath
+(URL) 
+{ 
+    var result = unescape(URL.substring(0,(URL.lastIndexOf("/")) + 1)); 
+    return result; 
+} 
+
+function showDirPath(URL) { 
+    alert(getDirPath(URL)); 
+} 
+</script> 
+</head> 
+<body> 
+<form> 
+<input type="button" value="URL" onclick="showDirPath(window.location.href)" /> 
+</form> 
+</body> 
+</html>

@@ -1,0 +1,39 @@
+<html>
+<head>
+<title>Date Object</title>
+</head>
+<body>
+<h1>Date Object</h1>
+<h2>New Date object with current date and time</h2>
+<pre>
+//Syntax: new Date();
+var NOW = new Date();
+</pre>
+<b>Result:</b>
+<script type="text/javascript">
+ var NOW = new Date();
+ document.write(NOW);
+</script>
+
+<h2>New Date object with specific date and time</h2>
+<pre>
+//Syntax: new Date("month dd, yyyy hh:mm:ss);
+var RED_SOX_WINS = new Date("October 21, 2004 12:01:00");
+</pre>
+<b>Result:</b>
+<script type="text/javascript">
+ var RED_SOX_WINS = new Date("October 21, 2004 12:01:00");
+ document.write(RED_SOX_WINS);
+</script>
+
+<pre>
+//Syntax: new Date(yyyy, mm, dd, hh, mm, ss, ms);
+RED_SOX_WINS = new Date(2004, 9, 21, 12, 01, 00, 00);
+</pre>
+<b>Result:</b>
+<script type="text/javascript">
+ RED_SOX_WINS = new Date(2004, 9, 21, 12, 01, 00, 00);
+ document.write(RED_SOX_WINS);
+</script>
+</body>
+</html>

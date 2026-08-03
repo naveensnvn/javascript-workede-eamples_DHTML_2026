@@ -1,0 +1,24 @@
+<HTML>
+<head>
+<script language="JavaScript">
+   function function1() 
+   {
+       window.open("onDblClick.html", "", ""); 
+   } 
+      function function2() 
+   {
+     //  window.open("arrayconcat.html", "", "");
+     alert("onFocus EVENT Generated");	 
+   }
+   
+</script>
+</head>
+<body>
+   Press the Tab key to set focus on the link below.<br>
+   <a id="myL" href="onBounce.html" target=_blank onBlur="function1()" onFocus="function2()">
+   OnBlur Event
+   </a>
+   <br>
+   Now press the Tab key again to move focus to another element.
+</body>
+<HTML>
